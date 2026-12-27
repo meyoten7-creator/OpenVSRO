@@ -7,6 +7,15 @@ Built with **Visual Studio 2026** (MSVC v145, `cl 19.5x`, static CRT) as C++20 a
 original binaries are 32-bit programs of Visual C++ 2005 SP1. What differs from them, and how it was
 checked, is in [docs/MODERNIZE.md](docs/MODERNIZE.md).
 
+## vSRO 1.188 review increment
+
+[Audit corrections](docs/native-intelligence/00-AUDIT-STATUS.md) · [Feature status](docs/native-intelligence/FEATURE-DELIVERY-MATRIX.md) · [Tests](docs/native-intelligence/TEST-REPORT.md) · [Handover](docs/native-intelligence/phase0/HANDOVER.md) · [Build and rollback](releases/1.188-phase0.1/README.md)
+
+The GameServer now checks that a character load still belongs to the pending lobby attempt.
+This is a source review, **not** an offline player runtime or a production release. Linux
+regressions passed; Windows, client and farm acceptance are open. The supplied database
+media failed consistency checks. Do not use those restores for gameplay.
+
 ## Layout
 
 | Path | Content |
@@ -31,7 +40,7 @@ build.cmd
 build.cmd servers
 build.cmd gameserver
 build.cmd NO_UI=1 servers gameserver gfxfilemanager
-build.cmd tests gamemath
+build.cmd tests gamemath characterload itemwire
 ```
 
 `build.cmd` builds the libraries (the base build and the per-module builds), `build.cmd servers`
@@ -45,8 +54,8 @@ exactly what it affects, the targets compile in parallel and a build with nothin
 fraction of a second. `tools\gen_ninja.py` also writes `compile_commands.json` next to the build
 file for clangd / editors.
 
-`NO_UI=1` builds servers without any window code and `tests gamemath` the
-tests that need no database. Each combination has its own folder below `build`. The options and
+`NO_UI=1` builds servers without any window code and `tests gamemath characterload itemwire` runs the
+listed database-free checks. Each combination has its own folder below `build`. The options and
 what was tested with each are in [docs/MODERNIZE.md](docs/MODERNIZE.md), the way to Linux in
 [docs/LINUX.md](docs/LINUX.md).
 
@@ -104,6 +113,7 @@ built and keeping it interoperable for private study. It is not affiliated with 
 Joymax or any publisher of Silkroad Online. "Silkroad Online" and related names are trademarks of
 their respective owners.
 
-The repository contains only original code written for this project. No original binaries, game
-data, client files or database content are included, and none will be accepted. To run anything
-built from here you need your own legitimately obtained copy of the game files.
+Use only your own legitimately obtained game files. This checkout contains pre-existing
+Win32 resource files and three database backup artifacts; it does not supply a complete
+client installation or a verified farm. Treat the existing media as sensitive. Do not add,
+redistribute or publish client packs, backup data, private extracts, configuration or keys.

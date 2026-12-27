@@ -7922,3 +7922,11 @@ Work on a dedicated feature branch from the current repository default branch. I
 ## 11.8 Final acceptance report
 
 At completion, list implemented features, exact changed paths, migrations, client media and DDJ assets, SMC panels, tests passed/failed/blocked, build artifacts, release version and commit, branch and PR URL, deployment steps and remaining work. Clearly distinguish implemented, built, tested and released. If the entire catalog cannot be completed in one run, commit a working tested increment, update the matrix and handover with the next exact task, and do not mark the full project complete.
+
+---
+
+**Repository progress links (2026-12-27; not a change to the requirements):**
+[Handover](docs/native-intelligence/phase0/HANDOVER.md) |
+[Delivery matrix](docs/native-intelligence/FEATURE-DELIVERY-MATRIX.md) |
+[Test report](docs/native-intelligence/TEST-REPORT.md) |
+[Source-only review](releases/1.188-phase0.1/README.md).

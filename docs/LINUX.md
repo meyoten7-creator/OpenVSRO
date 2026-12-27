@@ -15,6 +15,7 @@ python3 unixodbc-dev`). clang does not work: the servers need `-fnon-call-except
 python3 Platform/Linux/build.py
 ninja -f build/linux/build.ninja servers        # build/linux/bin
 ninja -f build/linux/build.ninja tests          # builds and runs tests/
+ninja -f build/linux/build.ninja characterload itemwire  # explicit GS regressions, no DB
 python3 Platform/Linux/check_layouts.py         # needs gdb
 ```
 

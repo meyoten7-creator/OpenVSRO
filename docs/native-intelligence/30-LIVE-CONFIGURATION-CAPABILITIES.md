@@ -1,5 +1,7 @@
 # 30 — Live Configuration vs Restart-Required Capabilities
 
+> **Phase 0 update · 2026-12-27** — The “Yes” labels below are historical claims only. The [dashboard shard-edit contract](22-SMC-INTEGRATION-MATRIX.md) **fails** static comparison. Treat `CFG-001` as `REQUIRES_IMPLEMENTATION`; no change is authorized. Existing boot-cached reference consumers and the `CHAR-005` binary require a controlled restart. `QA-001` has no live state. See [current classifications](phase0/features/impact.csv). No SQL mutation, restart, live reload or rollback was tested.
+
 | Setting / System | Source | Live Editable via SMC? | Reload Mechanism | Restart Required? |
 |---|---|---|---|---|
 | Server Process Running State | MachineManager (`CreateProcessA`) | **Yes** (`0x7006`/`0x7007`/`0x7308`) | Immediate process start/stop | Process-level |

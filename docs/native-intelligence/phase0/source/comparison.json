@@ -1,0 +1,115 @@
+{
+  "baseline": "47fe999f7e005a5ecfa2508ed51416668094a131",
+  "branch_base": "24ab7b42afe80642f3f795b5ee6818493c0c8538",
+  "native_candidate": "54496e6580871f9bfd633fcce53a9bcb607ac59f",
+  "native_files": [
+    "Platform/Linux/build.py",
+    "SilkroadOnline/Server/SR_GameServer/AsyncQuery_CharDataLoader.cpp",
+    "SilkroadOnline/Server/SR_GameServer/AsyncQuery_CharDataLoader.h",
+    "SilkroadOnline/Server/SR_GameServer/GObjRelationMgr.cpp",
+    "SilkroadOnline/Server/SR_GameServer/InstanceCOS.h",
+    "SilkroadOnline/Server/SR_GameServer/Lobby.cpp",
+    "SilkroadOnline/Server/SR_GameServer/Lobby.h",
+    "targets.py",
+    "tests/CharacterLoad.cpp",
+    "tests/ItemWire.cpp"
+  ],
+  "input_changes_excluding_revision": [],
+  "resource_scan_changes_excluding_revision": [],
+  "source_digest": {
+    "database-api.csv": {
+      "rows_before": 888,
+      "rows_after": 904,
+      "added_test_leads_ignoring_line": 16,
+      "removed_ignoring_line": 0,
+      "baseline_sha256": "e306a26298dd5d80def783647abda7dc5261d46175b8261af090aa14e06e3264",
+      "candidate_sha256": "4f08d573f8b98ca7f1d67dae8520ba088de3f7b0a6625a13f1767a28bc07e4d5"
+    },
+    "instance-columns.csv": {
+      "rows_before": 452,
+      "rows_after": 452,
+      "added_test_leads_ignoring_line": 0,
+      "removed_ignoring_line": 0,
+      "baseline_sha256": "8878cc69d1d2228751848ccc53834fb99f6dd6dcea8b7d1bee1ddd0bfbb09cdf",
+      "candidate_sha256": "8878cc69d1d2228751848ccc53834fb99f6dd6dcea8b7d1bee1ddd0bfbb09cdf"
+    },
+    "object-review.csv": {
+      "rows_before": 1504,
+      "rows_after": 1504,
+      "added_test_leads_ignoring_line": 0,
+      "removed_ignoring_line": 0,
+      "baseline_sha256": "fdab6b45cdfc3f106fc53189ef43f3e364d3e0464f625e787fde0562e0ccd5dc",
+      "candidate_sha256": "fdab6b45cdfc3f106fc53189ef43f3e364d3e0464f625e787fde0562e0ccd5dc"
+    },
+    "record-slots.csv": {
+      "rows_before": 212,
+      "rows_after": 212,
+      "added_test_leads_ignoring_line": 0,
+      "removed_ignoring_line": 0,
+      "baseline_sha256": "9e859cd0f191cb59d3b88668d2df7a6e528cae877dbf3eb4c3efdc7f3630d325",
+      "candidate_sha256": "9e859cd0f191cb59d3b88668d2df7a6e528cae877dbf3eb4c3efdc7f3630d325"
+    },
+    "slot-uses.csv": {
+      "rows_before": 105,
+      "rows_after": 105,
+      "added_test_leads_ignoring_line": 0,
+      "removed_ignoring_line": 0,
+      "baseline_sha256": "2be8b847d77b97e78944e8255adf69883dc9561faaa83a11704e389f17b51447",
+      "candidate_sha256": "d9b6fc6a46941f8d7fd0b9ccea35d82cc23f57e0bc3f9a924596dbe00eb31228"
+    },
+    "sql-source.csv": {
+      "rows_before": 489,
+      "rows_after": 489,
+      "added_test_leads_ignoring_line": 0,
+      "removed_ignoring_line": 0,
+      "baseline_sha256": "d2e9126f5f71149e5232f4d168d4c58f0446486a4d5a5f74bd34f4e092bfad16",
+      "candidate_sha256": "10aa09a019aa87b85a1272f1c39c84c908b85871bbedc5d63def130d6b3cfc67"
+    },
+    "unbound-dependencies.csv": {
+      "rows_before": 237,
+      "rows_after": 237,
+      "added_test_leads_ignoring_line": 0,
+      "removed_ignoring_line": 0,
+      "baseline_sha256": "8c87579fd28316156a3a6628707b7bbfe41bb312287b1012e735caef43867c7a",
+      "candidate_sha256": "8c87579fd28316156a3a6628707b7bbfe41bb312287b1012e735caef43867c7a"
+    }
+  },
+  "source_scope_after": {
+    "source_count": 4163,
+    "by_project": {
+      "Common": 14,
+      "AgentServer": 11,
+      "CertificationServer": 9,
+      "DownloadServer": 5,
+      "FarmManager": 5,
+      "GatewayServer": 21,
+      "GlobalManager": 40,
+      "MachineManager": 7,
+      "Tools": 324,
+      "JMX_Library": 252,
+      "JMX_ServerFramework": 59,
+      "Platform": 38,
+      "Landscape": 66,
+      "Launcher": 74,
+      "Replacer": 9,
+      "client": 2271,
+      "SR_GameServer": 786,
+      "SR_ShardManager": 109,
+      "ServerCommon": 51,
+      "tests": 11,
+      "toolchain": 1
+    },
+    "record_macros": 183,
+    "registrations": 212,
+    "records_not_in_arrays": [
+      "CRefShopObject"
+    ],
+    "slot_expressions": 105,
+    "direct_api_tokens": 904,
+    "sql_leads": {
+      "SQL_LITERAL": 461,
+      "REVIEW_FORMAT_OR_FRAGMENT": 26,
+      "IDENTIFIER_LITERAL": 2
+    }
+  }
+}

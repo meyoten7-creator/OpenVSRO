@@ -1,5 +1,7 @@
 # 16 — Native Client Resource & PK2 Data Table System
 
+> **Phase 0 update · 2026-12-27** — [Loader, resource and staging report](phase0/RESOURCES.md): Win32 resources and path literals are not archive contents. No 1.188 packs available here. No rendering, extraction or repack pass.
+
 **PK2 VFS:** `GFXFileManager.dll` (`IFileManager`, `CJArchiveFm`, Blowfish key `169841`) mounts `Media.pk2`, `Data.pk2`, `Map.pk2`, `Music.pk2`, `Particles.pk2`.
 
 ## Complete Client Data Readers (53 Files in `SilkroadOnline/Client/client/Data/`)

@@ -1,5 +1,7 @@
 # 31 — Incomplete, Disabled, Legacy & Open Systems Audit
 
+> **Phase 0 update · 2026-12-27** — Item 3 below is obsolete for the nine Linux servers: [native build and regressions passed](TEST-REPORT.md). That does not include Wine, a Windows UI, SMC or the game client. Item 7 is not a verified Windows result in this review.
+
 **Evidence Basis:** Direct inspection of `docs/MODERNIZE.md`, `docs/LINUX.md`, `docs/VSRO-Code-Fixes.md`, `sql/README.md`, and source files.
 
 1. **XTrap Anti-Cheat (`AgentServer/XTrap*`):** Legacy 32-bit `XTrap4Server.dll` cannot load in 64-bit `AgentServer.exe`; server logs a refusal and runs without XTrap (`AGENT_XTRAP_DETECTION_OFF=1` also available).

@@ -1,0 +1,135 @@
+Candidate source: 54496e6580871f9bfd633fcce53a9bcb607ac59f
+Branch base: 24ab7b42afe80642f3f795b5ee6818493c0c8538
+Reviewed output excerpts; not full build or SQL logs.
+
+Baseline build (47fe999f)
+[96/96] TEST build/linux/tests/LinuxPlatform
+[581/581] LINK build/linux/bin/libGFXFileManager.so
+
+Negative regression: owner-before (expected nonzero at this step)
+CharacterLoad: rejected prepare preserves owner FAIL
+
+Negative regression: record-before (expected nonzero at this step)
+CharacterLoad: retained slot 4 records 1
+CharacterLoad: retained slot 26 records 1
+CharacterLoad: retained slot 31 records 1
+CharacterLoad: retained slot 49 records 1
+CharacterLoad: retained slot 55 records 1
+CharacterLoad: canceled record ownership FAIL
+
+Negative regression: drain-before (expected nonzero at this step)
+CharacterLoad: retained slot 4 records 1
+CharacterLoad: retained slot 26 records 1
+CharacterLoad: retained slot 31 records 1
+CharacterLoad: retained slot 49 records 1
+CharacterLoad: retained slot 55 records 1
+CharacterLoad: queue, failure reply and canceled records FAIL
+
+Clean Linux candidate build (exit 0)
+[81/683] LINK build/linux/tests/StlChecks
+[82/683] TEST build/linux/tests/StlChecks
+[83/683] LINK build/linux/tests/ThreadDep
+[84/683] TEST build/linux/tests/ThreadDep
+[86/683] LINK build/linux/tests/LockFree
+[87/683] TEST build/linux/tests/LockFree
+[89/683] LINK build/linux/tests/PointerContainers
+[91/683] TEST build/linux/tests/PointerContainers
+[92/683] LINK build/linux/tests/ChunkPool
+[93/683] TEST build/linux/tests/ChunkPool
+[97/683] LINK build/linux/tests/LinuxPlatform
+[99/683] TEST build/linux/tests/LinuxPlatform
+[110/683] LINK build/linux/bin/GatewayServer
+[114/683] LINK build/linux/bin/DownloadServer
+[119/683] LINK build/linux/bin/MachineManager
+[125/683] LINK build/linux/bin/CertificationServer
+[129/683] LINK build/linux/bin/FarmManager
+[135/683] LINK build/linux/bin/AgentServer
+[157/683] LINK build/linux/bin/GlobalManager
+[238/683] LINK build/linux/bin/SR_ShardManager
+[662/683] LINK build/linux/bin/SR_GameServer
+[663/683] LINK build/linux/tests/GameMath
+[664/683] LINK build/linux/tests/ItemWire
+[665/683] TEST build/linux/tests/ItemWire
+[673/683] LINK build/linux/tests/CharacterLoad
+[674/683] TEST build/linux/tests/CharacterLoad
+[683/683] LINK build/linux/bin/libGFXFileManager.so
+CharacterLoad: rejected prepare preserves owner PASS
+CharacterLoad: record type PASS
+CharacterLoad: same PC after stale success PASS
+CharacterLoad: same PC after stale failure PASS
+CharacterLoad: other PC after stale success PASS
+CharacterLoad: other PC after stale failure PASS
+CharacterLoad: state, job, identity and one-shot checks PASS
+CharacterLoad: 1024 pool cycles including reused IDs PASS
+CharacterLoad: queue, failure reply and canceled records PASS
+ChunkPool: all passed
+ItemWire: ref=4 PASS
+ItemWire: ref=11 PASS
+ItemWire: ref=61 PASS
+ItemWire: ref=62 PASS
+ItemWire: fixtures PASS
+LinuxPlatform: right
+LockFree: right
+PointerContainers: right
+StlChecks: 56 cases, 0 failed
+ThreadDep: 64 threads ran with DEP on
+
+GameMath: two baseline files and candidate; 600000 lines per file; sha256=f2b0d0859544e01c614d1a0b65d1d36f66a57ae52acfbf5d7235a467fcfb568a
+50 of 93 structures compared, 0 differences
+
+Separate test lab: final native probe (exit 0)
+Preflight: LOG 0 SELECT tables
+Preflight: SHARD 123 SELECT tables
+ItemWire: connected to private test copies
+ItemWire: native RegisterRefTables PASS
+ItemWire: ref=4 PASS
+ItemWire: ref=11 PASS
+ItemWire: ref=61 PASS
+ItemWire: ref=62 PASS
+ItemWire: lab PASS
+Ephemeral native probe reader disabled; no changes to audit copies
+SQL Server exit: 0
+
+IDE path-adapted cross-check (Linux only)
+described [('characterload', ['build\\tests\\CharacterLoad.txt']), ('itemwire', ['build\\tests\\ItemWire.txt'])]
+46 projects in 7 solution folders, 4925 files, 1 configurations
+ignore-cr-at-eol diff: 0 bytes
+
+Repository gates
+check_reinvention: clean
+ok    clean
+ok    libjpeg pointer types are not CRT thunks
+ok    a real CRT jump thunk is flagged
+ok    a decompiler temporary is flagged
+4/4 passed
+
+Offline Python suite
+test_action_cannot_upgrade_the_classification (__main__.DeliveryChecks.test_action_cannot_upgrade_the_classification) ... ok
+test_dependency_cycle (__main__.DeliveryChecks.test_dependency_cycle) ... ok
+test_legacy_mapping (__main__.DeliveryChecks.test_legacy_mapping) ... ok
+test_links_dependencies_and_generated_view (__main__.DeliveryChecks.test_links_dependencies_and_generated_view) ... ok
+test_no_unearned_pass (__main__.DeliveryChecks.test_no_unearned_pass) ... ok
+test_wrong_action_evidence (__main__.DeliveryChecks.test_wrong_action_evidence) ... ok
+test_archive_members_fail_closed (__main__.Discovery.test_archive_members_fail_closed) ... ok
+test_bounded_winres (__main__.Discovery.test_bounded_winres) ... ok
+test_digests_and_limits (__main__.Discovery.test_digests_and_limits) ... ok
+test_loose_resources_and_duplicates (__main__.Discovery.test_loose_resources_and_duplicates) ... ok
+test_no_output_under_input_or_private_tree (__main__.Discovery.test_no_output_under_input_or_private_tree) ... ok
+test_allowlist_not_name_prefix (__main__.LabGuards.test_allowlist_not_name_prefix) ... ok
+test_diagnostic_rows_are_failure_not_success (__main__.LabGuards.test_diagnostic_rows_are_failure_not_success) ... ok
+test_interactive_login_rejects_nonterminal (__main__.LabGuards.test_interactive_login_rejects_nonterminal) ... ok
+test_moves_never_overwrite (__main__.LabGuards.test_moves_never_overwrite) ... ok
+test_reject_unreviewed_restore_types (__main__.LabGuards.test_reject_unreviewed_restore_types) ... ok
+test_comments_and_adjacent_cpp_strings (__main__.LexicalEvidence.test_comments_and_adjacent_cpp_strings) ... ok
+test_dynamic_and_static_leads_are_distinct (__main__.LexicalEvidence.test_dynamic_and_static_leads_are_distinct) ... ok
+test_every_table_profiled_and_reconciled (__main__.PublishedEvidence.test_every_table_profiled_and_reconciled) ... ok
+test_native_item_inputs (__main__.PublishedEvidence.test_native_item_inputs) ... ok
+test_no_false_pk2_coverage (__main__.PublishedEvidence.test_no_false_pk2_coverage) ... ok
+test_restore_status_preserved (__main__.PublishedEvidence.test_restore_status_preserved) ... ok
+test_reviewed_graph_matches_the_baseline_digests (__main__.PublishedEvidence.test_reviewed_graph_matches_the_baseline_digests) ... ok
+test_schema_display_names_and_cross_database_references (__main__.PublishedEvidence.test_schema_display_names_and_cross_database_references) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.502s
+
+OK

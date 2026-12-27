@@ -49,16 +49,15 @@ The IDE itself is optional: `build.cmd` only needs the build tools. The IDEs are
 
 ### The original binaries
 
-No original code, binary, game data or database content is in this repository, and none will be
-accepted. Two files from your own copy are read at build time (never copied in, never
-committed):
+The build uses the tracked Win32 `.res` files by default. Two optional overrides can be
+read from your own installation instead (do not commit the originals):
 
 | File | Supplies |
 |---|---|
 | `silkroad.exe` (the launcher) | the launcher's dialogs, bitmaps and icons |
 | `sro_client.exe` | the client's icons, cursors, dialogs, string tables and version info |
 
-Everything still builds without them; the affected exe just gets no resources. No key is compiled
+Without overrides the project uses the resources described below. No key is compiled
 in: the servers read theirs from `Server.cfg` at run time
 ([step 7](#7-keys-from-your-own-binaries)), so the same exes work with any setup.
 
@@ -570,5 +569,6 @@ build\bin\
     smc.exe            CommonGuiControl.dll VerData.dll       MailSender.dll     SMPlugins\*.dll
 ```
 
-Running any of them needs your own legitimately obtained game files, database and configuration.
-This repository ships none of that.
+Running a farm needs your own legitimately obtained game files, clean databases and configuration.
+The [three pre-existing backup artifacts](native-intelligence/phase0/DATABASE.md) do not meet
+that requirement. Do not use those restores for gameplay. See the [review test report](native-intelligence/TEST-REPORT.md).

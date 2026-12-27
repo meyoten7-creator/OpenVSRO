@@ -1,5 +1,7 @@
 # 26 — Complete Feature Dependency Matrix & Client Capability Matrix
 
+> **Phase 0 update · 2026-12-27** — [Dependencies per ID](phase0/features/impact.csv) are checked for cycles and missing IDs. The next chain is `CHAR-001` + `CORE-004` → `CHAR-005` → `CHAR-006` → `CHAR-007`; `AI-003` also needs `ITEM-001`. `OFF-001` needs `AI-003`, `AI-006` and `AI-007`. These edges do not waive clean data, assets and acceptance gates. See [load ownership](phase0/OWNERSHIP.md) and [ordered work](phase0/features/README.md). `GFXFileManager.dll` is built separately, not linked into the client as a pack reader implementation.
+
 ## 1. End-to-End Feature Dependency Matrix
 
 | Feature | Client | Server | DB | SP | Trigger | Packet | UI | Resource | Config | AI | Scheduler | SMC | Runtime | Persistence |

@@ -1,0 +1,2 @@
+database,object_id,parent_object_id,parent_column_id,name,expression,is_disabled,is_not_trusted,is_not_for_replication,is_system_named
+SRO_VT_SHARD,1771725960,370672964,6,CK___RefRentI__RentT__699A6488,([RentType] = 3 or ([RentType] = 2 or [RentType] = 1)),False,False,False,True

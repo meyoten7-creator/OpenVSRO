@@ -1,0 +1,21 @@
+{
+  "checkout": "47fe999f7e005a5ecfa2508ed51416668094a131",
+  "verified": {
+    "SRO_VT_ACCOUNT": {
+      "module_files": 76,
+      "profiled": 49,
+      "reference_files": 1,
+      "reference_rows": 0
+    },
+    "SRO_VT_LOG": {
+      "module_files": 15,
+      "profiled": 6
+    },
+    "SRO_VT_SHARD": {
+      "module_files": 362,
+      "profiled": 209,
+      "reference_files": 126,
+      "reference_rows": 190015
+    }
+  }
+}

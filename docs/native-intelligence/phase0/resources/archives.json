@@ -1,0 +1,9 @@
+{
+  "checkout": "47fe999f7e005a5ecfa2508ed51416668094a131",
+  "input_manifest": "../inputs.json",
+  "discovered": [],
+  "extraction": "BLOCKED_NO_ARCHIVE_INPUT",
+  "internal_files": [],
+  "changes": [],
+  "discovery_issues": []
+}

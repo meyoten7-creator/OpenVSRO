@@ -1,0 +1,5 @@
+database,class_desc,major_id,minor_id,name,value_type,value_bytes
+SRO_VT_ACCOUNT,OBJECT_OR_COLUMN,1822629536,0,MS_DiagramPane1,nvarchar,6288
+SRO_VT_ACCOUNT,OBJECT_OR_COLUMN,1822629536,0,MS_DiagramPaneCount,int,4
+SRO_VT_SHARD,OBJECT_OR_COLUMN,2081494544,0,MS_DiagramPane1,nvarchar,7088
+SRO_VT_SHARD,OBJECT_OR_COLUMN,2081494544,0,MS_DiagramPaneCount,int,4

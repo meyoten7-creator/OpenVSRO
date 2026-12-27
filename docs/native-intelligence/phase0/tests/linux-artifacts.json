@@ -1,0 +1,82 @@
+{
+  "source": "54496e6580871f9bfd633fcce53a9bcb607ac59f",
+  "scope": "Linux x64 lab build only. Not distributed. Includes debug paths; not asserted reproducible byte for byte.",
+  "outputs": {
+    "bin/AgentServer": {
+      "bytes": 14984672,
+      "sha256": "04bcfbd28e2c89d00e60085bbe27c74a97d91441ab267d4361b8663579b0b183"
+    },
+    "bin/CertificationServer": {
+      "bytes": 15615064,
+      "sha256": "aa46daadac7c6df4200efb8a7c3bd6a2d1aea20ed77f026f7365f71eddfd6af3"
+    },
+    "bin/DownloadServer": {
+      "bytes": 14334488,
+      "sha256": "7c132b4e9691a9728ad047f1db31cbfa56bdf77ff1d3ff3898d1d8e5ea4f2fa3"
+    },
+    "bin/FarmManager": {
+      "bytes": 14253472,
+      "sha256": "0a28cf906e1f1361af12df4e2ed09f555ce86bb10ba66210ea4cc86640d112c1"
+    },
+    "bin/GatewayServer": {
+      "bytes": 16915136,
+      "sha256": "3bb62948ef21fa5ef2ae19d146797ae9b025787c5330b6776c0df9c74039bd3c"
+    },
+    "bin/GlobalManager": {
+      "bytes": 20651872,
+      "sha256": "990bb2ad2eca1a9656e8ce11d698c8d213c32c1cf2f90981fde60edc7d19132c"
+    },
+    "bin/MachineManager": {
+      "bytes": 14383456,
+      "sha256": "49d233a2e1e90ab979505b324f88ee4474888808af4a19197296731f9422967f"
+    },
+    "bin/SR_GameServer": {
+      "bytes": 204285512,
+      "sha256": "caec196159a8a026f8091cafb4fb1300f922d40d148e84fab59014dab5a45862"
+    },
+    "bin/SR_ShardManager": {
+      "bytes": 61418096,
+      "sha256": "9c10356da4b672b787c1cacea1c37d9e52e306ec410845b40ce25366a70a701e"
+    },
+    "bin/libGFXFileManager.so": {
+      "bytes": 1617360,
+      "sha256": "3cd65a3875753f98f398e082c47befeffb44a1c93969051ad2cda07fce324ba6"
+    },
+    "tests/CharacterLoad": {
+      "bytes": 204620280,
+      "sha256": "e5a0c684f48809c1adbebc5d2f6fb0f9b792a6df089277e0b5827ed38f535e32"
+    },
+    "tests/ChunkPool": {
+      "bytes": 5474344,
+      "sha256": "3dbe89505c0c2b7d0049aa9181c538ad91b01a8bff07e19e127de0534a6dcb04"
+    },
+    "tests/GameMath": {
+      "bytes": 204963816,
+      "sha256": "d727598564c727906a86f4f753d7a75f89e8894da7bcaa2af9c76b3956ad8420"
+    },
+    "tests/ItemWire": {
+      "bytes": 205043192,
+      "sha256": "c59e6c8ac07c77b5ee7ce1f31a75e2ebf7d41b3fba924248e0b67c852d91ae95"
+    },
+    "tests/LinuxPlatform": {
+      "bytes": 3875784,
+      "sha256": "02aa71b45ab660385129a9c14f46087876722a5886fdebafa940afc2c6cf6e42"
+    },
+    "tests/LockFree": {
+      "bytes": 4432760,
+      "sha256": "d583be83eee844e6b44ddb0f5331d8310e65750440221133700dde3ef7cb18d6"
+    },
+    "tests/PointerContainers": {
+      "bytes": 5420240,
+      "sha256": "cead444ef9a1216501001d46bfd2c07ef05130f032c03f1d6aa38fef65f024b7"
+    },
+    "tests/StlChecks": {
+      "bytes": 4061416,
+      "sha256": "b4daa6ee8321d2c9cec6d11556b05ca9187d44a120cd97dc4fc93abe36008b48"
+    },
+    "tests/ThreadDep": {
+      "bytes": 3844504,
+      "sha256": "5f55a0f22f0861c631ddae2a6fe0c991ae5682919063ed9709a51cd7075220ee"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+database,object_id,name,parent_class_desc,parent_id,type_desc,is_disabled,is_instead_of_trigger,is_not_for_replication,event,is_first,is_last
+SRO_VT_ACCOUNT,523148909,trgPaygate_Trans_Log,OBJECT_OR_COLUMN,427148567,SQL_TRIGGER,False,False,False,INSERT,False,False

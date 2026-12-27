@@ -1,5 +1,7 @@
 # 33 — Mandatory Future Development Contract & Implementation Guidelines
 
+> **Phase 0 update · 2026-12-27** — Use the [review and operator guide](../../releases/1.188-phase0.1/README.md), [impact record requirements](phase0/features/README.md) and [exact test commands](TEST-REPORT.md). Supply explicit changed C++ files to the reinvention checker. A static match or a management acknowledgement alone is not an acceptance test.
+
 Every future OpenVSRO developer or coding agent MUST execute this checklist before writing code:
 
 1. Read `00-AUDIT-STATUS.md`, `04-NATIVE-CODING-STYLE.md`, `10-DATABASE-CODING-STYLE.md`, and the domain document (`05`, `06`, `12`, `14`, `15`, `17`, `19`, `27`, `29`).
