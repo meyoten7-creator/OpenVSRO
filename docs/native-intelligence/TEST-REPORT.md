@@ -65,6 +65,18 @@ git diff --check 24ab7b42 HEAD
 | Read-only extraction / checks / local read-back | PASS, 0 | 264 tables profiled, 453 module definitions and 127 private reference streams checked, 101 FK anti-joins. All 11 SQL scripts compared, **zero executed**. SQL script compatibility and semantic anomalies are not cleared by a digest. |
 | Separate `ItemWire --lab` | PASS, 0 | Restricted reader on separate restored LOG/SHARD test copies, same class of CHECKDB findings outside selected tables. Effective SELECT restricted to 0 LOG and 123 SHARD reference tables. Native `RegisterRefTables` and four reference/factory/serialization checks passed. No login data or inventory reads. An earlier wrapper exited 1 after the probe on a reader-name cleanup precondition; shutdown and disable verified separately. Final candidate batch passed including reader disable and engine exit 0. Disposable reader secret removed. |
 
+## Review package rebuild · 1.188-phase0.1
+
+A **second** clean Linux x86-64 build ran from an isolated `git archive` of the native paths at `54496e6580871f9bfd633fcce53a9bcb607ac59f` on 2026-12-27 UTC. No SQL media included. [Commands and operator notes](../../releases/1.188-phase0.1/README.md) · [Release manifest, binary hashes before and after stripping](../../releases/1.188-phase0.1/manifest.json).
+
+| Gate | Observed result |
+|---|---|
+| Optimized rebuild | PASS, exit 0. GCC 14.3.0 `-O2 -DNDEBUG -DOPENVSRO_NO_UI`; 683/683 steps and all eight native tests. Ninja dry run: no work. Build was **not warning-free**: 1,100 warning lines, including 891 repeated `COverlapJob::Init` warnings. The earlier build log had 230 warning lines. No direct `file:line: warning` in the eight changed C++ files. |
+| Repeated tests | PASS, exit 0. `CharacterLoad` nine groups, `ItemWire` four refs plus fixture summary; 600,000 `GameMath` lines matched the first build byte for byte, Linux layouts 50/93 with zero differences. The restricted SQL probe was **not** repeated against this rebuilt executable. |
+| Packaging | PASS, exit 0. `package-linux.sh` staged copies only, retained the originals and used `strip --strip-debug`. The existing-package negative check refused an overwrite. Independent extraction verified 14 digests, ten ELF64 x86-64 binaries with execute bits, three notices and one readme. Direct dependencies resolved using `/lib64/ld-linux-x86-64.so.2 --list` in the lab build environment. This does not exercise driver setup, dynamically loaded plugins or server start. |
+
+`OpenVSRO-Linux-x64-1.188-phase0.1.tar.gz` · 9,724,999 bytes · SHA-256 `a8b751bc6eece7a417c8c0f173a1ef1faad23376bba084268af65f8850871487`. This private server review archive is **not in Git**. It is not the GitHub release workflow, a Windows package, a live test or a release approval. All three DB consistency failures and the manual gates below still apply.
+
 ## Blocked acceptance and exact next runs
 
 **Windows build:** use a fresh Windows x64 checkout, Visual Studio 2026/v145, Windows SDK, MFC for the launcher, Git and Python. No databases or proprietary packs are required to compile. Verify the [SDK discrepancy](phase0/RESOURCES.md) first. [Installation](../INSTALL.md) and [CI definitions](../../.github/workflows/modernize.yml) take precedence over old 32-bit instructions. In Command Prompt run each command separately, stopping on failure:

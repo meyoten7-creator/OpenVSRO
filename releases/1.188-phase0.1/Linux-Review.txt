@@ -1,0 +1,38 @@
+OpenVSRO 1.188-phase0.1 | Linux x86-64 server review build
+Native revision: 54496e6580871f9bfd633fcce53a9bcb607ac59f
+Repository: https://github.com/meyoten7-creator/OpenVSRO
+
+For private testing only. This is NOT an approved deployment, a Windows build,
+a game client, or an offline AI player. Do not connect to a production service.
+
+From this extracted directory run:
+    sha256sum --check SHA256SUMS
+
+Expected programs: AgentServer, CertificationServer, DownloadServer, FarmManager,
+GatewayServer, GlobalManager, MachineManager, SR_GameServer and SR_ShardManager.
+Keep libGFXFileManager.so next to the executables. These are optimized headless
+builds. Debug information is removed, function names retained. There is no
+installer and no program runs merely by extracting the archive.
+
+Follow docs/LINUX.md in the review checkout. Use a compatible x86-64 system
+(Ubuntu 24.04 or Debian 13 as documented) with unixODBC and FreeTDS. Supply
+separately authorized matching 1.188 resources, configuration, clean databases
+including Certification, and an isolated test network. No data, credentials,
+server configuration, client packs or DB patches are included.
+
+STOP: all three backup sets supplied with the base checkout restored, but failed
+DBCC CHECKDB. Do not use them for gameplay. Do not use dashboard shard editing
+on this revision: its operation codes disagree with the receivers. Windows,
+SMC and full farm behavior remain unverified. Do not treat a local item test as
+proof of a visible in-game item.
+
+Read docs/native-intelligence/TEST-REPORT.md and releases/1.188-phase0.1/README.md
+in the review checkout before any authorized lab use. Drain and fully stop the
+old GS before any lab replacement. On unexpected login, save, ownership or
+shutdown behavior keep admission closed. Restore the previous compatible lab
+binary and configuration after reconciliation. A binary rollback cannot undo
+writes. The original login defect returns on rollback. No SQL or asset rollback
+is required by this change.
+
+The notices directory contains the license texts for Asio and Lua from the
+source tree. This review package grants no rights to proprietary game data.

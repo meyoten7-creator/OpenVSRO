@@ -12,8 +12,8 @@ checked, is in [docs/MODERNIZE.md](docs/MODERNIZE.md).
 [Audit corrections](docs/native-intelligence/00-AUDIT-STATUS.md) · [Feature status](docs/native-intelligence/FEATURE-DELIVERY-MATRIX.md) · [Tests](docs/native-intelligence/TEST-REPORT.md) · [Handover](docs/native-intelligence/phase0/HANDOVER.md) · [Build and rollback](releases/1.188-phase0.1/README.md)
 
 The GameServer now checks that a character load still belongs to the pending lobby attempt.
-This is a source review, **not** an offline player runtime or a production release. Linux
-regressions passed; Windows, client and farm acceptance are open. The supplied database
+The Linux x64 review build is **not** an offline player runtime or a production release.
+Linux regressions passed; Windows, client and farm acceptance are open. The supplied database
 media failed consistency checks. Do not use those restores for gameplay.
 
 ## Layout

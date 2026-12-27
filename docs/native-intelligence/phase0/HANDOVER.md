@@ -2,13 +2,13 @@
 
 **Review only · 27 December 2026 UTC.** One GameServer change and two native regression programs are ready for code review. No autonomous player was created. No farm or production operation was performed. The full specification and even the full Phase 0 acceptance gate remain **open**.
 
-[Audit delta](../00-AUDIT-STATUS.md) · [Matrix](../FEATURE-DELIVERY-MATRIX.md) · [Test report](../TEST-REPORT.md) · [Reproduction](../../../tools/phase0/README.md) · [Source review and rollback](../../../releases/1.188-phase0.1/README.md)
+[Audit delta](../00-AUDIT-STATUS.md) · [Matrix](../FEATURE-DELIVERY-MATRIX.md) · [Test report](../TEST-REPORT.md) · [Reproduction](../../../tools/phase0/README.md) · [Linux packaging and rollback](../../../releases/1.188-phase0.1/README.md)
 
 ## Start here
 
 * Repository selected by the owner: `meyoten7-creator/OpenVSRO`, base `master` at `24ab7b42afe80642f3f795b5ee6818493c0c8538`, branch `feature/vsro188-phase0-evidence`. This choice overrides the different owner named in Parts 10–11. **Native SMC** supersedes the earlier standalone CPM. No separate desktop manager. No merge, tag, public release, deployment, live DB writes or automatic remediation authorized.
 * Initial clean discovery: `47fe999f7e005a5ecfa2508ed51416668094a131`. No root `AGENTS.md`. The supplied nine-part instructions were an exact prefix of the eleven-part `AGENT.md` at the linked base. Base specification SHA-256 `46784544201717937183cbb45cffb138f2e8a5e0755b7dfdcc4a43b14a5e5716`. Only progress links have been appended. The baseline code, SQL and media are unchanged between those two commits.
-* Native code and builds: **`54496e6580871f9bfd633fcce53a9bcb607ac59f`**. The [file list and scan comparison](source/comparison.json) distinguish it from later evidence, tests of the tools and packaging. `git rev-parse HEAD` identifies the exact review checkout. A local commit is not proof of push or pull request. Compare with `git ls-remote --heads origin master feature/vsro188-phase0-evidence` and the PR head before review.
+* Native code and builds: **`54496e6580871f9bfd633fcce53a9bcb607ac59f`**. The [file list and scan comparison](source/comparison.json) distinguish it from later evidence, tests of the tools and packaging. The evidence commit is `76e106f9684188e1a39e626e24d0b6a0b0b17b3c`. The [manifest](../../../releases/1.188-phase0.1/manifest.json) identifies the separate Linux archive; no binaries are committed. `git rev-parse HEAD` identifies the exact review checkout. A local commit is not proof of push or pull request. Compare with `git ls-remote --heads origin master feature/vsro188-phase0-evidence` and the PR head before review.
 
 ## What is and is not delivered
 
