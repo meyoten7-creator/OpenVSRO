@@ -1,5 +1,7 @@
 # 17 — Dedicated AI, NPC, Monster & Spawn Systems Audit
 
+> **Phase 0 update · 2026-12-27** — The following monster systems are not a server-owned player. [Reference checks](phase0/DATABASE.md#graph-and-exceptions) found 2,407 unmatched nest rows; region-specific impact is unverified. See [the controller boundary](phase0/OWNERSHIP.md) before attempting `AI-003`.
+
 ```mermaid
 flowchart TB
     DB["Tab_RefHive / Tab_RefNest / Tab_RefTactics"] --> Hive["CAIHive"]

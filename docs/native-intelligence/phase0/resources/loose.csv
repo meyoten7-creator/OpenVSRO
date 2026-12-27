@@ -1,0 +1,60 @@
+path,role,detected
+repo/JMX_CommonServers/CertificationServer/res/ServerFrameworkRes.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/CertificationServer/res/overlay.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp
+repo/JMX_CommonServers/CertificationServer/res/state0.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp
+repo/JMX_CommonServers/CertificationServer/res/state1.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp
+repo/JMX_CommonServers/CertificationServer/res/state2.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp
+repo/JMX_CommonServers/CertificationServer/res/state3.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp
+repo/JMX_CommonServers/CertificationServer/res/state4.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp
+repo/JMX_CommonServers/CertificationServer/res/state5.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp|32x32/4bpp
+repo/JMX_CommonServers/CertificationServer/res/state6.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp
+repo/JMX_CommonServers/CertificationServer/res/state7.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp
+repo/JMX_CommonServers/CertificationServer/res/state8.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp
+repo/JMX_CommonServers/GatewayServer/ImageTrans/ImageTrans.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/GatewayServer/ImageTrans/res/ImageTrans.tlb,other; not client pack evidence,UNCLASSIFIED
+repo/JMX_CommonServers/GatewayServer/ImageTrans/res/ImageTrans_reg.txt,other; not client pack evidence,UNCLASSIFIED
+repo/JMX_CommonServers/GatewayServer/ImageTrans/res/glyphs.bin,other; not client pack evidence,UNCLASSIFIED
+repo/JMX_CommonServers/Tools/ServiceManager/CommonGuiControl/CommonGuiControl.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/CommonGuiControl/resources/102.wav,other; not client pack evidence,RIFF WAVE header
+repo/JMX_CommonServers/Tools/ServiceManager/CommonGuiControl/resources/103.wav,other; not client pack evidence,RIFF WAVE header
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/CAS/CAS.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ConcurrentUserLog/ConcurrentUserLog.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/IPBlock/IPBlock.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ModulePatch/ModulePatch.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ModulePatch/VerData/VerData.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ModulePatch/resources/101.ico,other; not client pack evidence,ICO 16x16/8bpp
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ModulePatch/resources/102.ico,other; not client pack evidence,ICO 16x16/8bpp
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ModulePatch/resources/103.bmp,other; not client pack evidence,BMP header
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/Notice/Notice.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_Notice/SR_Notice.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_Scheduler/SR_Scheduler.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_Statistics/SR_Statistics.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_Statistics/plugin.manifest,other; not client pack evidence,manifest by suffix
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_UserData/SR_UserData.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_UserEdit/SR_UserEdit.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_UserLog/SR_UserLog.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_UserLog/plugin.manifest,other; not client pack evidence,manifest by suffix
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_UserPunishment/SR_UserPunishment.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_UserPunishment/MailSender/MailSender.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/Security/Security.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/ServerControl.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/102.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/103.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/104.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/105.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/106.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/107.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/108.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp|32x32/4bpp
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/109.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/110.ico,other; not client pack evidence,ICO 16x16/8bpp|32x32/8bpp
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/114.ico,other; not client pack evidence,ICO 16x16/8bpp
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/115.ico,other; not client pack evidence,ICO 16x16/8bpp
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/122.wav,other; not client pack evidence,RIFF WAVE header
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/123.wav,other; not client pack evidence,RIFF WAVE header
+repo/JMX_CommonServers/Tools/ServiceManager/Plugins/UserControl/UserControl.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_CommonServers/Tools/ServiceManager/SMC/SMC.rc,other; not client pack evidence,Win32 RC source; declared code page not detected
+repo/JMX_Library/gfx/GFXFileManager/GFXFileManager.rc,other; not client pack evidence,Win32 RC source; declared code page 949
+repo/SilkroadOnline/Client/Launcher/res/Silkroad.res,client source tree,Win32 RES; 60 entries
+repo/SilkroadOnline/Client/Replacer/Replacer.ico,client source tree,ICO 32x32/8bpp
+repo/SilkroadOnline/Client/Replacer/Replacer.rc,client source tree,Win32 RC source; declared code page 949
+repo/SilkroadOnline/Client/client/res/sro_client.res,client source tree,Win32 RES; 42 entries

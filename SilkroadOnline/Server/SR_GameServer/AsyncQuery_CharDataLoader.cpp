@@ -243,6 +243,7 @@ AQ_CharDataLoader::AQ_CharDataLoader()
     m_dwCharID = 0;
     m_dw34 = 0;
     m_nType = AQ_TYPE_CHAR_DATA_LOADER;
+    m_bOwnsLoginRows = false;
 }
 
 AQ_CharDataLoader::~AQ_CharDataLoader()
@@ -318,6 +319,12 @@ void AQ_CharDataLoader::ReleaseId()
     m_dw34 = 0;
     m_dwShardID = 0;
     m_nTarget = CHAR_DATA_LOAD_NONE;
+    // A failed, stale or canceled login never gave these rows to the factory.
+    // PCData::Release handles the common lists but not all login rows. Do
+    // this here, not in OnComplete: ReleaseAll can skip both callbacks.
+    if (m_bOwnsLoginRows)
+        m_Data.ReleaseUnclaimedLoginRows();
+    m_bOwnsLoginRows = false;
     m_Data.Release();
     MemoList_Release(&m_listMemo);
     BlockedWhispererList_Release(&m_listBlocked);
@@ -332,6 +339,14 @@ void AQ_CharDataLoader::Init(DWORD dwJID, DWORD dwCharID, int nTarget, DWORD_PTR
         BSAssertFail();
         m_Data.Release();
     }
+    // These pointers are set late by Execute. A canceled or failed login can own
+    // only the rows actually fetched for this attempt, never a prior PC's rows.
+    m_bOwnsLoginRows = nTarget == CHAR_DATA_LOAD_CHAR;
+    if (m_bOwnsLoginRows)
+    {
+        m_Data.m_pTrijob = NULL;
+        m_Data.m_pSafeTrade = NULL;
+    }
     InitOwner();
     m_dwJID = dwJID;
     m_dwCharID = dwCharID;
@@ -342,6 +357,30 @@ void AQ_CharDataLoader::Init(DWORD dwJID, DWORD dwCharID, int nTarget, DWORD_PTR
     BlockedWhispererList_Release(&m_listBlocked);
 }
 
+PCData* AQ_CharDataLoader::TakeLoginData()
+{
+    if (!m_bOwnsLoginRows || m_nTarget != CHAR_DATA_LOAD_CHAR || !m_Data.m_pRecord ||
+        !m_Data.m_pRecord->IsKindOf(CInstancePC::ThisClass()) ||
+        (DWORD)static_cast<CInstancePC*>(m_Data.m_pRecord)->CharID != m_dwCharID)
+        return NULL;
+    // Even an unsuccessful factory call can have consumed some of the rows.
+    m_bOwnsLoginRows = false;
+    return &m_Data;
+}
+
+// Do not look up a player a second time by account after a canceled load.
+void AQ_CharDataLoader::CommitBlockedWhisperers(CGObjPC& pc)
+{
+    for (CDBRecordList::iterator it = m_listBlocked.begin(); it != m_listBlocked.end(); ++it)
+    {
+        CInstanceBlockedWhispererEntity* pRecord = (CInstanceBlockedWhispererEntity*)*it;
+        if (pRecord)
+            pc.m_WhisperMgr.AddLoadedName(pRecord->TargetName);
+        else
+            BSAssertFail();
+    }
+}
+
 bool AQ_CharDataLoader::OnComplete()
 {
     if (m_nTarget == CHAR_DATA_LOAD_CHAR)
@@ -349,46 +388,6 @@ bool AQ_CharDataLoader::OnComplete()
         if (!g_pLobby)
             BSAssertFail();
         g_pLobby->OnCharDataLoadingCompleted(this, TRUE);
-        if (!m_listBlocked.size())
-            return true;
-        if (!g_pLobby)
-            BSAssertFail();
-        LobbyEntry* pEntry = g_pLobby->Find(m_dwJID);
-        const char* pszError;
-        int nLine;
-        if (!pEntry)
-        {
-            pszError = "Blocked Whisperer Commit Failed! LobbyEntry is not exists!! (%d)";
-            nLine = 1372;
-        }
-        else if (!pEntry->m_pPC)
-        {
-            pszError = "Blocked Whisperer Commit Failed! PC is not exists!! (%d)";
-            nLine = 1380;
-        }
-        else
-        {
-            // Never NULL: the manager is a member of the player.
-            WMGR::CWhisperManager* pMgr = &pEntry->m_pPC->m_WhisperMgr;  // +0x1FC0
-            if (pMgr)
-            {
-                for (CDBRecordList::iterator it = m_listBlocked.begin();
-                     it != m_listBlocked.end(); ++it)
-                {
-                    CInstanceBlockedWhispererEntity* pRecord =
-                        (CInstanceBlockedWhispererEntity*)*it;
-                    if (pRecord)
-                        pMgr->AddLoadedName(pRecord->TargetName);
-                    else
-                        BSAssertFail();
-                }
-                return true;
-            }
-            pszError = "Blocked Whisperer Commit Failed! Whipser manager not found!! (%d)";
-            nLine = 1388;
-        }
-        LogPrintf(0x2000000, pszError, nLine);
-        BSAssertFail();
         return true;
     }
 

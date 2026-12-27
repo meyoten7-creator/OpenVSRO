@@ -1,5 +1,7 @@
 # 25 — Project-Wide Verified Feature Catalog
 
+> **Phase 0 update · 2026-12-27** — The 40 original IDs below are preserved. For current status and new review units use the [delivery matrix](FEATURE-DELIVERY-MATRIX.md), derived from the [impact records](phase0/features/impact.csv). `CHAR-005` is implemented but awaits full login acceptance. `QA-001` passes only as a diagnostic. `GM-001`, `CFG-001` and `DATA-001` have specific failures. Historical “implemented” labels are not integration results.
+
 Every feature below is grounded in verified source files, classes, packets, and database objects.
 
 | Feature ID | Domain | Feature Name | Status | Primary Source Evidence | DB Objects | Packets | SMC Support |

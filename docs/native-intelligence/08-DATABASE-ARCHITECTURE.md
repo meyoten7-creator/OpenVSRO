@@ -1,8 +1,10 @@
 # 08 — Complete Database Architecture Audit
 
+> **Phase 0 update · 2026-12-27** — The original environment below is not a connection instruction. Historical example credentials have been removed. [Three restored sets](phase0/DATABASE.md) supersede the earlier no-backup assumption. All failed CHECKDB. The LOG database supplied is `SRO_VT_LOG`; do not infer aliases for missing targets. [Eleven script comparisons](phase0/database/script-review.csv); none applied.
+
 **Verification Status:**
 - **Source-Verified:** Every ODBC connection, table registration, direct query, and stored procedure call across all C++ sources + all 6 SQL scripts in `sql/`.
-- **Live SQL Server (`127.0.0.1`, `sa`/`123123`):** **BLOCKED** — No SQL Server is running on `127.0.0.1:1433` in this Linux sandbox, and no `.bak`/`.mdf`/`.ldf` files exist in the repository (`README.md`). Live schema metadata (indexes, non-code-referenced triggers, SQL Agent jobs) is documented as **BLOCKED** in `32-UNKNOWN-AND-BLOCKED.md`.
+- **Live SQL Server (`127.0.0.1`, [historical example credentials removed]):** **BLOCKED** — No SQL Server is running on `127.0.0.1:1433` in this Linux sandbox, and no `.bak`/`.mdf`/`.ldf` files exist in the repository (`README.md`). Live schema metadata (indexes, non-code-referenced triggers, SQL Agent jobs) is documented as **BLOCKED** in `32-UNKNOWN-AND-BLOCKED.md`.
 
 ## 1. Logical Databases (vSRO 1.188)
 

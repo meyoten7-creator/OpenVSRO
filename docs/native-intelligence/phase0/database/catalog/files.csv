@@ -1,0 +1,7 @@
+database,file_id,name,type_desc,data_space_id,state_desc,size_pages,max_pages,growth,is_percent_growth,is_read_only,is_sparse
+SRO_VT_ACCOUNT,1,SRO_VT_ACCOUNT,ROWS,1,ONLINE,25352,-1,12800,False,False,False
+SRO_VT_ACCOUNT,2,SRO_VT_ACCOUNT_log,LOG,0,ONLINE,12864,-1,12800,False,False,False
+SRO_VT_LOG,1,SRO_VT_LOG,ROWS,1,ONLINE,17936,-1,12800,False,False,False
+SRO_VT_LOG,2,SRO_VT_LOG_log,LOG,0,ONLINE,12928,-1,12800,False,False,False
+SRO_VT_SHARD,1,SRO_VT_SHARD,ROWS,1,ONLINE,38792,-1,12800,False,False,False
+SRO_VT_SHARD,2,SRO_VT_SHARD_log,LOG,0,ONLINE,25664,-1,12800,False,False,False

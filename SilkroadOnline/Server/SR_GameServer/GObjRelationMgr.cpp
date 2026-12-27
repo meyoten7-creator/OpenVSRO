@@ -173,6 +173,23 @@ void CharData::Release()
     m_dwSummonerGameID = 0;
 }
 
+// The loader reads the PC first. After the factory starts, even a failed
+// creation may have transferred these records to another owner.
+void PCData::ReleaseUnclaimedLoginRows()
+{
+    if (!m_pRecord || !g_pShardDB)
+        return;
+    ReleaseRecords(m_listAvatarItem, 4);
+    ReleaseRecords(m_listGameWorldData, 0x1A);
+    ReleaseRecords(m_listCollectionBook, 0x37);
+    if (m_pTrijob && m_pTrijob->GetOwner())
+        m_pTrijob->GetOwner()->FreeRecord(m_pTrijob);
+    if (m_pSafeTrade && m_pSafeTrade->GetOwner())
+        m_pSafeTrade->GetOwner()->FreeRecord(m_pSafeTrade);
+    m_pTrijob = NULL;
+    m_pSafeTrade = NULL;
+}
+
 // PCData::vf02 (0x431080)
 void PCData::Release()
 {

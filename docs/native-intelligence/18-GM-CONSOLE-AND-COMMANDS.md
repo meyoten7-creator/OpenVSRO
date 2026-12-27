@@ -1,5 +1,7 @@
 # 18 — GM Console & Native Administrative Commands Audit
 
+> **Phase 0 update · 2026-12-27** — [Trace of command 7](phase0/GM.md) supersedes the generic claims below. `OnGMCommandReq` checks command-source permission via `CGMLevelManager` (level 5 for this operation). A local success string or server ACK does not prove a ground drop or direct inventory grant. No live command or fix here.
+
 **Evidence Basis:** Direct inspection of `SilkroadOnline/Server/SR_GameServer/Object/GObjPC_MsgHandler_SpecialCommand.cpp` (opcode `0x7010` / reply `0xB010`) and `SilkroadOnline/Client/client/CIFConsole.cpp` (`Shift+~` GM console, waypoint completion `Setting\gmwpfort.dat`, F1 command list).
 
 ## 1. Execution Flow & Permission Gate

@@ -1,5 +1,7 @@
 # 11 — Complete Source-to-Database Integration Matrix
 
+> **Phase 0 update · 2026-12-27** — Use the [indexed registrations, slot references and SQL dependency graph](phase0/DATABASE.md#graph-and-exceptions) alongside this historical table. Name matches are not confirmed calls. `SQL-001` has no matching target in the supplied SHARD set.
+
 **Total Extracted Bindings:** 204
 
 | Calling Process / Module | Source Evidence | Target Database | SQL Object | Kind | Verification |

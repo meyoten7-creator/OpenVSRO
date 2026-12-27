@@ -1,0 +1,85 @@
+{
+  "checked_utc": "2026-12-27T20:19:36+00:00",
+  "checkout": "47fe999f7e005a5ecfa2508ed51416668094a131",
+  "compared_stores": [
+    "_Inventory",
+    "_InventoryForAvatar",
+    "_InventoryForLinkedStorage",
+    "_Chest",
+    "_InvCOS",
+    "_GuildChest"
+  ],
+  "shard_counts": {
+    "active_object_zero_id": 0,
+    "active_duplicate_code_groups_db_collation": 0,
+    "active_duplicate_id_groups": 0,
+    "item_missing_derived": 0,
+    "bionic_tid1_1_missing_derived": 0,
+    "struct_tid1_4_missing_derived": 0,
+    "expendable_maxstack_over_byte": 91,
+    "expendable_maxstack_below_one": 3,
+    "active_item_drop_path_xxx_or_empty": 3,
+    "character_zero_id": 1,
+    "nonzero_character_missing_user_map": 0,
+    "nonzero_character_multiple_user_rows": 0,
+    "nonzero_char_ref_missing_or_disabled": 0,
+    "nonzero_char_no_level_definition": 0,
+    "nonzero_char_no_region_exact_numeric_match": 0,
+    "nonzero_char_missing_skill_or_disabled": 0,
+    "nonzero_char_missing_mastery": 0,
+    "nonzero_char_missing_quest_or_disabled": 0,
+    "inventory_slot_item_zero": 101,
+    "item_id_zero": 1,
+    "nonzero_item_ref_missing_or_disabled": 0,
+    "nonzero_item_without_pool_row": 0,
+    "nonzero_serial_duplicate_groups": 0,
+    "binding_without_nonzero_item": 723,
+    "active_gacha_missing_or_inactive_item": 0,
+    "nonzero_service_drop_assign_missing_or_inactive_item": 0,
+    "enabled_link_no_enabled_target": 0,
+    "enabled_link_no_enabled_origin": 0,
+    "nest_missing_hive": 0,
+    "nest_missing_tactics": 2407,
+    "tactics_obj_missing_or_inactive": 9,
+    "_Inventory_missing_nonzero_item": 0,
+    "_InventoryForAvatar_missing_nonzero_item": 0,
+    "_InventoryForLinkedStorage_missing_nonzero_item": 0,
+    "_Chest_missing_nonzero_item": 0,
+    "_InvCOS_missing_nonzero_item": 0,
+    "_GuildChest_missing_nonzero_item": 0,
+    "multi_slot_nonzero_item_groups": 0,
+    "nonzero_items_outside_six_slot_tables": 1
+  },
+  "review": {
+    "unmatched_bindings": {
+      "n": 723,
+      "ids": 576,
+      "negative": 0,
+      "no_pool_row": 723,
+      "has_pool_row": 0
+    },
+    "unmatched_nests": {
+      "n": 2407,
+      "ids": 172,
+      "zero_id": 0,
+      "flag_zero": 2407,
+      "type_zero": 1589,
+      "type_one": 818,
+      "positive_max": 2407
+    },
+    "unresolved_tactic_objects": {
+      "n": 9,
+      "zero_id": 9,
+      "missing": 0,
+      "inactive": 9,
+      "nest_rows": 0
+    },
+    "pool_membership": {
+      "n": 9,
+      "nonzero_without_item": 0,
+      "zero_with_item": 1
+    }
+  },
+  "constraints_checked": 101,
+  "unmatched_fk_rows_sum": 0
+}

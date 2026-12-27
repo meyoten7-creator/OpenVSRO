@@ -1,0 +1,145 @@
+{
+  "version": "1.188-phase0.1",
+  "date_utc": "2026-12-27",
+  "purpose": "PRIVATE_LINUX_REVIEW_ONLY",
+  "public_release": false,
+  "deployed": false,
+  "repository": "meyoten7-creator/OpenVSRO",
+  "branch": "feature/vsro188-phase0-evidence",
+  "base": "24ab7b42afe80642f3f795b5ee6818493c0c8538",
+  "native_commit": "54496e6580871f9bfd633fcce53a9bcb607ac59f",
+  "native_tree": "0627505d0929ad74dd0cb59e18e0ca74bdcb5c19",
+  "evidence_commit": "76e106f9684188e1a39e626e24d0b6a0b0b17b3c",
+  "native_paths": [
+    "Platform/Linux/build.py",
+    "SilkroadOnline/Server/SR_GameServer/AsyncQuery_CharDataLoader.cpp",
+    "SilkroadOnline/Server/SR_GameServer/AsyncQuery_CharDataLoader.h",
+    "SilkroadOnline/Server/SR_GameServer/GObjRelationMgr.cpp",
+    "SilkroadOnline/Server/SR_GameServer/InstanceCOS.h",
+    "SilkroadOnline/Server/SR_GameServer/Lobby.cpp",
+    "SilkroadOnline/Server/SR_GameServer/Lobby.h",
+    "targets.py",
+    "tests/CharacterLoad.cpp",
+    "tests/ItemWire.cpp"
+  ],
+  "git_package": "SOURCE_ONLY",
+  "linux": {
+    "archive": "OpenVSRO-Linux-x64-1.188-phase0.1.tar.gz",
+    "bytes": 9724999,
+    "sha256": "a8b751bc6eece7a417c8c0f173a1ef1faad23376bba084268af65f8850871487",
+    "platform": "Linux x86-64 headless",
+    "host": "Debian 12",
+    "compiler": "GCC/G++ 14.3.0",
+    "ninja": "1.11.1",
+    "strip": "GNU strip (GNU Binutils for Debian) 2.40",
+    "packaging": "strip --strip-debug applied to copies only; SHA256SUMS in archive",
+    "dependencies": [
+      "libc.so.6",
+      "libgcc_s.so.1",
+      "libm.so.6",
+      "libodbc.so.2",
+      "libstdc++.so.6"
+    ],
+    "highest_observed_versions": {
+      "CXXABI": "CXXABI_1.3.13",
+      "GCC": "GCC_4.2.0",
+      "GLIBC": "GLIBC_2.34",
+      "GLIBCXX": "GLIBCXX_3.4.30"
+    },
+    "programs": {
+      "AgentServer": {
+        "bytes": 1235080,
+        "sha256": "8d08b80b273e9a6ea37035c9a4efbc11c0b1dae90f530fd6870504a4905e8a61",
+        "before_strip_sha256": "b61c1f2bee6e5e59de567d231243bffa560c00a5323ae83271edfee3ed8448a5"
+      },
+      "CertificationServer": {
+        "bytes": 1288184,
+        "sha256": "ab6a4473199a79d0d5774b00b2ba25aa2f1db965bcad754a9393dca26ed120dd",
+        "before_strip_sha256": "05957112ac9e4e342d77aa5a3ae8fc40bad6a1f0a9c72e86bd514083a93ac91c"
+      },
+      "DownloadServer": {
+        "bytes": 1179160,
+        "sha256": "7893ebef2bd2e765b4db7fda2a73d45dca3f639713eadf4498225812c18de009",
+        "before_strip_sha256": "a68f51ed8ed86b539da9c24c8f4d30b985691cac82f1f9bc74d410d0e4526a05"
+      },
+      "FarmManager": {
+        "bytes": 1174904,
+        "sha256": "58ab0c93adac232e3d312ea77452b18e521e887dcbb1f90baabf7cd0d90c7d5e",
+        "before_strip_sha256": "c2f883bc927db513bc7b4239ca79d5daefb37352985c537cabe2b82f633ccd6c"
+      },
+      "GatewayServer": {
+        "bytes": 1401848,
+        "sha256": "ba7b28d2b39dcd915df39991d856361da6e9dc0fae9335602622f2b4959ce78c",
+        "before_strip_sha256": "81ac6bef16fe6f5bdd6bcf7a37f378b58a6229ddd31413dff156b071bc90e045"
+      },
+      "GlobalManager": {
+        "bytes": 1823120,
+        "sha256": "c19281089d7b88a34ccf2ddf41697fc9531e0c0d5bb814a0f954753208d49a38",
+        "before_strip_sha256": "a9b89413147227a345dcf44608b616338d143edd7e15ad8b19427010674ec7b5"
+      },
+      "MachineManager": {
+        "bytes": 1179536,
+        "sha256": "1c9518f1c654454fdcfaeed46eec08f954c4945fd2b299986062ad771d2bbde6",
+        "before_strip_sha256": "debacaa98a6eea54d8da4f40f135a6656c3e387e89c651972957b25ef22360c1"
+      },
+      "SR_GameServer": {
+        "bytes": 12602368,
+        "sha256": "e9c88b370ef713dc4ccd083b7deed369f1555a8413cc29f4752c5432ec234081",
+        "before_strip_sha256": "9532d048d2a7669c0c396dfa81a8db035e8edc6c0ff9acbf7593abb4742f8481"
+      },
+      "SR_ShardManager": {
+        "bytes": 4409456,
+        "sha256": "c6e892a626401b5353a6c4ac0c180cade87cd59a75a50670a4955ade9b5fab4c",
+        "before_strip_sha256": "4f978da1759a341932045ec3f2978d137756e8d9cb6c2e25d829173ce23ba478"
+      },
+      "libGFXFileManager.so": {
+        "bytes": 130296,
+        "sha256": "05ede4c5b754d7f4d81b5b5a62724129aa235b01188f39a88ce4f12f4c82260a",
+        "before_strip_sha256": "d2b3327951e34c280826eb93890a37413d536f4781bf6be83eda799754726a33"
+      }
+    }
+  },
+  "features": {
+    "CHAR-005": {
+      "native": "PASS: Linux native regression only",
+      "acceptance": "BLOCKED",
+      "reload": "RESTART_REQUIRED",
+      "reason": "GameServer local login invariant, no operator control"
+    },
+    "QA-001": {
+      "native": "PASS: Linux item diagnostic only",
+      "acceptance": "PASS: diagnostic only",
+      "reload": "NOT APPLICABLE",
+      "reason": "Offline test, no runtime installation"
+    }
+  },
+  "schema_version_change": false,
+  "sql_migrations": [],
+  "sql_rollback": [],
+  "client_patch": [],
+  "media_text": [],
+  "ddj": [],
+  "smc_changes": [],
+  "wire_changes": [],
+  "gates": {
+    "optimized_linux_steps": 683,
+    "clean_tests_passed": 8,
+    "build_warning_lines": 1100,
+    "linux_layout_subset": "50/93 compared, 0 differences",
+    "game_math_sha256": "f2b0d0859544e01c614d1a0b65d1d36f66a57ae52acfbf5d7235a467fcfb568a",
+    "offline_python_passed": 24,
+    "archive_verification": "PASS: 14 file digests after extraction, 10 ELF x86-64 checks, dependencies resolved in isolated build environment only",
+    "integrity": "FAIL: nine CHECKDB consistency errors on three databases",
+    "gm_result": "FAIL: static success reporting",
+    "shard_edit": "FAIL: static dashboard and receiver mismatch",
+    "windows": "BLOCKED",
+    "client_smc_farm": "BLOCKED"
+  },
+  "docs": {
+    "report": "docs/native-intelligence/TEST-REPORT.md",
+    "matrix": "docs/native-intelligence/FEATURE-DELIVERY-MATRIX.md",
+    "handover": "docs/native-intelligence/phase0/HANDOVER.md",
+    "upgrade_and_rollback": "releases/1.188-phase0.1/README.md",
+    "changed_paths_except_this_checksum_file": "releases/1.188-phase0.1/SHA256SUMS"
+  }
+}

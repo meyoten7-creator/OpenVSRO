@@ -59,6 +59,7 @@ LobbyEntry::LobbyEntry()
     m_nState = -1;
     m_dwPrepareTick = 0;
     m_dwLastTick = 0;
+    m_dwLoadJobID = 0;
     m_dwPartyID = 0;
     m_dwPartyMatchingID = 0;
 }
@@ -186,8 +187,8 @@ WORD CLobby::CanEnter(DWORD dwJID)
     return 0x401;
 }
 
-// sub_4374C0: on every error but the failed entry creation / insertion the JID's entry is
-// removed (also the one already in the lobby when CanEnter refused the JID).
+// sub_4374C0. Unlike the original, a rejected prepare may not remove another
+// attempt's entry (in particular, an entry still waiting for its save).
 WORD CLobby::OnPrepareUser(CMsg* pMsg, BYTE byMode, DWORD dwRelayID, DWORD* pdwJID)
 {
     GAME_USER_INFO info;
@@ -199,53 +200,28 @@ WORD CLobby::OnPrepareUser(CMsg* pMsg, BYTE byMode, DWORD dwRelayID, DWORD* pdwJ
     info.dwAgentServerSession = CMainProcess::GetBodySession(info.w08);
     *pdwJID = info.dwJID;
 
-    WORD wResult;
     if (!info.dwAgentServerSession)
     {
-        LogPrintf(0x1000000,
-                  "PrepareForUserLogin:: AgentServerSessionID doesn't exsist! [JID: %d]",
-                  info.dwJID);
-        wResult = 0x418;
+        LogPrintf(0x1000000, "PrepareForUserLogin: no AgentServer session");
+        return 0x418;
     }
-    else
+    WORD wResult = CanEnter(info.dwJID);
+    if (wResult != 0x401)
+        return wResult;
+
+    LobbyEntry* pEntry = new LobbyEntry;
+    if (!pEntry->Create(pMsg, &info, byMode) || !Enter(pEntry))
     {
-        wResult = CanEnter(info.dwJID);
-        if (wResult != 0x401)
-        {
-            LogPrintf(0x1000000, "PrepareForUserLogin:: CanEnterLobby Failed!! [JID: %d]",
-                      *pdwJID);
-        }
-        else
-        {
-            LobbyEntry* pEntry = new LobbyEntry;
-            const char* pszError = NULL;
-            if (!pEntry->Create(pMsg, &info, byMode))
-                pszError = "PrepareForUserLogin:: LobbyEntry::Create Failed!! [JID: %d]";
-            else if (!Enter(pEntry))
-                pszError = "PrepareForUserLogin:: EnterLobby Failed! [JID: %d]";
-            if (pszError)
-            {
-                LogPrintf(0x1000000, pszError, *pdwJID);
-                wResult = 0x415;
-                if (pEntry)
-                {
-                    delete pEntry;
-                    return wResult;
-                }
-            }
-            else
-            {
-                pEntry->m_dwRelayID = dwRelayID;
-                if (LoadCharData(Find(*pdwJID)))
-                    return 0x401;
-                LogPrintf(0x1000000, "PrepareForUserLogin:: _LoadCharData Failed!!! [JID: %d]",
-                          *pdwJID);
-                wResult = 0x417;
-            }
-        }
+        LogPrintf(0x1000000, "PrepareForUserLogin: cannot create or insert lobby entry");
+        delete pEntry;
+        return 0x415;
     }
+    pEntry->m_dwRelayID = dwRelayID;
+    if (LoadCharData(pEntry))
+        return 0x401;
+    LogPrintf(0x1000000, "PrepareForUserLogin: cannot post character load");
     Remove(info.dwJID);
-    return wResult;
+    return 0x417;
 }
 
 // sub_4376A0
@@ -261,16 +237,30 @@ BOOL CLobby::Enter(LobbyEntry* pEntry)
 // sub_437710
 BOOL CLobby::LoadCharData(LobbyEntry* pEntry)
 {
-    if (!pEntry)
+    if (!pEntry || pEntry->m_nState != 0 || pEntry->m_dwLoadJobID ||
+        !pEntry->m_Info.dwJID || !pEntry->m_Info.dw04)
         return FALSE;
     AQ_CharDataLoader* pJob = AQ_CharDataLoader::Alloc();
     pJob->Init(pEntry->m_Info.dwJID, pEntry->m_Info.dw04, CHAR_DATA_LOAD_CHAR, 0);
     CTask* pTask = GetSingleton_CMainProcess()->m_apOverlapTask[0];
     if (!pTask)
         BSAssertFail();
+    pEntry->m_dwLoadJobID = pJob->m_dwID;
     if (GetSingleton_CMainProcess()->PostJobToTask(pJob, pTask))
         return TRUE;
+    // PostJobToTask already returned the job to its pool.
+    pEntry->m_dwLoadJobID = 0;
     return FALSE;
+}
+
+bool LobbyEntry::ConsumeCharLoad(const AQ_CharDataLoader* pJob)
+{
+    if (!pJob || m_nState != 0 || m_pPC || !m_dwLoadJobID || m_dwLoadJobID != pJob->m_dwID ||
+        pJob->m_nTarget != CHAR_DATA_LOAD_CHAR || m_Info.dwJID != pJob->m_dwJID ||
+        m_Info.dw04 != pJob->m_dwCharID)
+        return false;
+    m_dwLoadJobID = 0;
+    return true;
 }
 
 // sub_437780
@@ -279,20 +269,17 @@ void CLobby::OnCharDataLoadingCompleted(AQ_CharDataLoader* pLoader, BOOL bSuccee
     if (!pLoader)
         return;
     LobbyEntry* pEntry = Find(pLoader->m_dwJID);
-    if (!pEntry)
+    if (!pEntry || !pEntry->ConsumeCharLoad(pLoader))
+    {
+        // There is no reply to send on the replacement's relay.
+        LogPrintf(0x1000000, "CharDataLoadingCompleted: ignored stale character load");
         return;
+    }
 
     DWORD dwJID = pEntry->m_Info.dwJID;
     DWORD dwRelayID = pEntry->m_dwRelayID;
     WORD wResult;
-    if (pEntry->m_nState)
-    {
-        LogPrintf(0x1000000,
-                  "CharDataLoadingCompleted:: It's not working by LOGIN sequence [JID: %d]",
-                  dwJID);
-        wResult = 0x40E;
-    }
-    else if (!bSucceeded)
+    if (!bSucceeded)
     {
         LogPrintf(0x1000000,
                   "CharDataLoadingCompleted:: CharData loading failed![JID: %d, CharID: %d]",
@@ -301,14 +288,11 @@ void CLobby::OnCharDataLoadingCompleted(AQ_CharDataLoader* pLoader, BOOL bSuccee
     }
     else
     {
-        PCData* pData = &pLoader->m_Data;
+        PCData* pData = pLoader->TakeLoginData();
         wResult = 0x417;
-        if (!pData->m_pRecord)
+        if (!pData)
         {
-            LogPrintf(0x1000000,
-                      "CharDataLoadingCompleted:: Char Loading is succeeded but pointer is "
-                      "NULL!! [JID: %d, CharID: %d]",
-                      dwJID, pLoader->m_dwCharID);
+            LogPrintf(0x1000000, "CharDataLoadingCompleted: missing or mismatched PC record");
         }
         else
         {
@@ -350,6 +334,7 @@ void CLobby::OnCharDataLoadingCompleted(AQ_CharDataLoader* pLoader, BOOL bSuccee
                 }
                 else
                 {
+                    pLoader->CommitBlockedWhisperers(*pPC);
                     pEntry->m_nState = 1;
                     pEntry->m_fElapsed = 0.0f;
                     wResult = 0x401;

@@ -1,0 +1,38 @@
+{
+  "source_count": 4161,
+  "by_project": {
+    "Common": 14,
+    "AgentServer": 11,
+    "CertificationServer": 9,
+    "DownloadServer": 5,
+    "FarmManager": 5,
+    "GatewayServer": 21,
+    "GlobalManager": 40,
+    "MachineManager": 7,
+    "Tools": 324,
+    "JMX_Library": 252,
+    "JMX_ServerFramework": 59,
+    "Platform": 38,
+    "Landscape": 66,
+    "Launcher": 74,
+    "Replacer": 9,
+    "client": 2271,
+    "SR_GameServer": 786,
+    "SR_ShardManager": 109,
+    "ServerCommon": 51,
+    "tests": 9,
+    "toolchain": 1
+  },
+  "record_macros": 183,
+  "registrations": 212,
+  "records_not_in_arrays": [
+    "CRefShopObject"
+  ],
+  "slot_expressions": 105,
+  "direct_api_tokens": 888,
+  "sql_leads": {
+    "SQL_LITERAL": 461,
+    "REVIEW_FORMAT_OR_FRAGMENT": 26,
+    "IDENTIFIER_LITERAL": 2
+  }
+}

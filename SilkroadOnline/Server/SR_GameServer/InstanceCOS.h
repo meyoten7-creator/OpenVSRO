@@ -46,6 +46,9 @@ public:
     // PCData::vf02 (0x431080): with a shard database CharData::Release, then the player's own
     // records and lists.
     virtual void Release();                                                 // 2
+    // Rewrite helper: only for a pending CHAR_DATA_LOAD_CHAR that did not
+    // hand data to the character factory. Not part of the virtual interface.
+    void ReleaseUnclaimedLoginRows();
     // PCData::vf03 (0x44ae90): CharData::IsEmpty's checks plus the skill and mastery lists and
     // the gold.
     virtual BOOL IsEmpty();                                                 // 3

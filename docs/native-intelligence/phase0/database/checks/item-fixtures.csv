@@ -1,0 +1,5 @@
+ID,CodeName128,Service,CashItem,Bionic,TypeID1,TypeID2,TypeID3,TypeID4,CanDrop,CanPick,Country,DecayTime,Link,MaxStack,NameStrID128,DescStrID128,AssocFileObj128,AssocFileDrop128,AssocFileIcon128,enabled_code_count
+4,ITEM_ETC_HP_POTION_01,1,0,0,3,3,1,1,3,1,3,180000,4,50,SN_ITEM_ETC_HP_POTION_01,SN_ITEM_ETC_HP_POTION_01_TT_DESC,xxx,item\etc\drop_ch_bag.bsr,item\etc\hp_potion_01.ddj,1
+11,ITEM_ETC_MP_POTION_01,1,0,0,3,3,1,2,3,1,3,180000,11,50,SN_ITEM_ETC_MP_POTION_01,SN_ITEM_ETC_MP_POTION_01_TT_DESC,xxx,item\etc\drop_ch_bag.bsr,item\etc\mp_potion_01.ddj,1
+61,ITEM_ETC_SCROLL_RETURN_01,1,0,0,3,3,3,1,3,1,3,180000,61,50,SN_ITEM_ETC_SCROLL_RETURN_01,SN_ITEM_ETC_SCROLL_RETURN_01_TT_DESC,xxx,item\etc\drop_scroll.bsr,item\etc\scroll_return_01.ddj,1
+62,ITEM_ETC_AMMO_ARROW_01,1,0,0,3,3,4,1,3,1,3,180000,62,250,SN_ITEM_ETC_AMMO_ARROW_01,SN_ITEM_ETC_AMMO_ARROW_01_TT_DESC,xxx,item\etc\drop_ch_bag.bsr,item\etc\ammo_arrow_01.ddj,1

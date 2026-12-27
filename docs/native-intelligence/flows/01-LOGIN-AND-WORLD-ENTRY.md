@@ -1,5 +1,7 @@
 # Flow 01 — Client Login, Authentication & World Entry
 
+> **Phase 0 update · 2026-12-27** — [CHAR-005](../phase0/OWNERSHIP.md) binds a pending load to one main-task lobby entry before character creation. Canceled completions cannot take over the replacement entry. The later save and transfer flow still needs separate verification. This diagram is historical, not a live trace.
+
 ```mermaid
 sequenceDiagram
     participant C as sro_client.exe (CClientNet)

@@ -1,0 +1,540 @@
+{
+  "roots": {
+    "repo": ".",
+    "materials": "../materials",
+    "uploads": "../uploads",
+    "output": "../output"
+  },
+  "excluded": [
+    ".git"
+  ],
+  "files": [
+    {
+      "path": "repo/SRO_VT_ACCOUNT.bak",
+      "category": "backup",
+      "bytes": 14055936,
+      "sha256": "01edd63cb372f17516775c4ba616508b105ffc385c96872b6fc7b1d2bda561ce",
+      "signature": "TAPE signature only",
+      "media": "01edd63cb372f175.bak"
+    },
+    {
+      "path": "repo/SRO_VT_LOG.bak",
+      "category": "backup",
+      "bytes": 3965440,
+      "sha256": "3f991e86b1dc8acfc2b6633205bea250ed7ea77c2a6bd1568d5d0265873c2b87",
+      "signature": "TAPE signature only",
+      "media": "3f991e86b1dc8acf.bak"
+    },
+    {
+      "path": "repo/SRO_VT_SHARD.zip",
+      "category": "container",
+      "bytes": 7158575,
+      "sha256": "e59b00257a57279857c1570a7dca3c33758f7b3a3a0bbb9d82ff5bbbadba16d1",
+      "signature": "ZIP"
+    },
+    {
+      "path": "repo/SRO_VT_SHARD.zip!/SRO_VT_SHARD.bak",
+      "category": "backup",
+      "bytes": 74291712,
+      "sha256": "b4d85a043ebce36c8704768dce0dfa63ff9418c8489241d8441b7902e28fa37a",
+      "signature": "TAPE signature only",
+      "member_index": 0,
+      "compressed_bytes": 7158409,
+      "crc32": "4c816b4a",
+      "crc_check": "PASS",
+      "media": "b4d85a043ebce36c.bak"
+    },
+    {
+      "path": "repo/JMX_CommonServers/CertificationServer/res/ServerFrameworkRes.rc",
+      "category": "loose resource candidate",
+      "bytes": 1354,
+      "sha256": "968f2e8bacfca5454670a6a22cdcc1d4c6716935f9ca0a1c76ecab521f524b1b",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/CertificationServer/res/overlay.ico",
+      "category": "loose resource candidate",
+      "bytes": 3638,
+      "sha256": "a25e7adeb04b7c97347143957574dec9df9b9f974f6f619e59adc46b302f6e06",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/CertificationServer/res/state0.ico",
+      "category": "loose resource candidate",
+      "bytes": 3638,
+      "sha256": "90728d7253afb8e80cb38935ca372a82517df745daa02584e5295d01b2bbd449",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/CertificationServer/res/state1.ico",
+      "category": "loose resource candidate",
+      "bytes": 3638,
+      "sha256": "19dddc831bf794c72590ac78d57409f234648539957c0c9465572b3f786b9625",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/CertificationServer/res/state2.ico",
+      "category": "loose resource candidate",
+      "bytes": 3638,
+      "sha256": "6b9fafde4534539803c569d10303de6e76afe06fde75101f2e45d70e26f573a5",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/CertificationServer/res/state3.ico",
+      "category": "loose resource candidate",
+      "bytes": 3638,
+      "sha256": "03ddb8d9b4559e3f0c1ceca3b7c5d9e8e2e67fa97970a113259056c93b0fed7b",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/CertificationServer/res/state4.ico",
+      "category": "loose resource candidate",
+      "bytes": 3638,
+      "sha256": "b66a875a3edd11afd2caf2ac1af858da673ccc717bd6cb957f46e786dd374da6",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/CertificationServer/res/state5.ico",
+      "category": "loose resource candidate",
+      "bytes": 4398,
+      "sha256": "e9ebd3f2dc366b0252248bf4e00e3256ae69d468f93a014a9fd36ca8b9e5c573",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/CertificationServer/res/state6.ico",
+      "category": "loose resource candidate",
+      "bytes": 3638,
+      "sha256": "4b394ead1a3ed320fcb6fafd9e2c442a05b7533eeadc15081d1a665feedba44f",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/CertificationServer/res/state7.ico",
+      "category": "loose resource candidate",
+      "bytes": 3638,
+      "sha256": "fc36cef04d9ecffe055557465b16fa73fdb305dd487c5e428c8b05a9dc4fbc04",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/CertificationServer/res/state8.ico",
+      "category": "loose resource candidate",
+      "bytes": 3638,
+      "sha256": "a210e48c3afa14a528d35ab33ac58a2c2e7fe131727e4478aff74be46cd5407f",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/GatewayServer/ImageTrans/ImageTrans.rc",
+      "category": "loose resource candidate",
+      "bytes": 1405,
+      "sha256": "bee39512216231c607ccc60b6dd25961bd9daa322e97699fc59282954d86afe8",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/GatewayServer/ImageTrans/res/ImageTrans.tlb",
+      "category": "loose resource candidate",
+      "bytes": 2480,
+      "sha256": "9ac554a8ab6782ebeda08f895824f9d566f5da7b9d5da8321ce0447e775f05ab",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/GatewayServer/ImageTrans/res/ImageTrans_reg.txt",
+      "category": "loose resource candidate",
+      "bytes": 114,
+      "sha256": "0d151d22a21f6e2555d9aa405aae2efa15d84454b9f0071ab126e2e9319ed006",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/GatewayServer/ImageTrans/res/glyphs.bin",
+      "category": "loose resource candidate",
+      "bytes": 12058624,
+      "sha256": "8b157c54cfb761779a7790950570de97d6646158a7c45a960e85eecc8580cefe",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/CommonGuiControl/CommonGuiControl.rc",
+      "category": "loose resource candidate",
+      "bytes": 887,
+      "sha256": "d6d5877cc1fbef3124b759fc1fed895034e542c684331803abd082ea2d266b71",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/CommonGuiControl/resources/102.wav",
+      "category": "loose resource candidate",
+      "bytes": 92782,
+      "sha256": "9ba4f45ddef1542ba4f264a03e60142957a396b77d9cbfe8f36c20aed904f3d7",
+      "signature": "RIFF"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/CommonGuiControl/resources/103.wav",
+      "category": "loose resource candidate",
+      "bytes": 438392,
+      "sha256": "0d33440f3daf79f42f888a18e2eeaaeba4862b7968d734b58754e237020a9bf3",
+      "signature": "RIFF"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/CAS/CAS.rc",
+      "category": "loose resource candidate",
+      "bytes": 8933,
+      "sha256": "66babe2031b72cd360654d66b470bc7b243be829835ba7c2ee564fd0b4065401",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ConcurrentUserLog/ConcurrentUserLog.rc",
+      "category": "loose resource candidate",
+      "bytes": 1454,
+      "sha256": "6c64ad2ca9e7e4654ee3ffc053ef8573b2065611e38c8280823c74efeefade63",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/IPBlock/IPBlock.rc",
+      "category": "loose resource candidate",
+      "bytes": 1684,
+      "sha256": "c394ddf79d63d687f8d53c45b4362e09f436f2215dcafc404d1142abad32f3be",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ModulePatch/ModulePatch.rc",
+      "category": "loose resource candidate",
+      "bytes": 290,
+      "sha256": "1686ce1b948942b5d97d5f6c22ddecda8cbc441c98bbb23461d466918df171e7",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ModulePatch/VerData/VerData.rc",
+      "category": "loose resource candidate",
+      "bytes": 954,
+      "sha256": "06ffb18327b6d594a1f0b9460e41ac7c06fd3402502a871f02e1c595ab4359e3",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ModulePatch/resources/101.ico",
+      "category": "loose resource candidate",
+      "bytes": 1406,
+      "sha256": "d2fdea8b92fc908f4be6888f97ce8ab6a246dde8c099fcae31c88362aaf2f03f",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ModulePatch/resources/102.ico",
+      "category": "loose resource candidate",
+      "bytes": 1406,
+      "sha256": "703384aea263ba32b7d603b1aec038bd8e14ef6f92955a6f5b0c1fee8e1f9aaf",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ModulePatch/resources/103.bmp",
+      "category": "loose resource candidate",
+      "bytes": 1014,
+      "sha256": "9bdf3bc15000752eb8738f547c054daabea62f0867c7374c8178d0ee3116ad04",
+      "signature": "BMP prefix"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/Notice/Notice.rc",
+      "category": "loose resource candidate",
+      "bytes": 1109,
+      "sha256": "3c1620301adfb4ab2967db321f620c26ed4004a507cde9071865facf1d01f18e",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_Notice/SR_Notice.rc",
+      "category": "loose resource candidate",
+      "bytes": 555,
+      "sha256": "d4f3807260fe44b94766f52fe6638c8b4fde57e41ebb1448fa279128c85ea11e",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_Scheduler/SR_Scheduler.rc",
+      "category": "loose resource candidate",
+      "bytes": 5496,
+      "sha256": "dd1708d9e299948048c6c97d58e8f2bfd707dd5a3b6b43a8d654b10c2587cb8a",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_Statistics/SR_Statistics.rc",
+      "category": "loose resource candidate",
+      "bytes": 3615,
+      "sha256": "a2d116298210429275c670742d754a35dc0fe62f43efaaea13d872922fce6836",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_Statistics/plugin.manifest",
+      "category": "loose resource candidate",
+      "bytes": 85,
+      "sha256": "a284d5731659ceeb61a72f25ca4ad17882fe1f95f8d39d1ab49bbe2bfe364605",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_UserData/SR_UserData.rc",
+      "category": "loose resource candidate",
+      "bytes": 29580,
+      "sha256": "9dac02eb4e4fce03759b86f36039788139104a0a914ab8e47f25c2e5773cb553",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_UserEdit/SR_UserEdit.rc",
+      "category": "loose resource candidate",
+      "bytes": 35694,
+      "sha256": "c889091b28430e77e66032c8a75fa0ff10d21be31c774826142b0dcb963fe5e1",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_UserLog/SR_UserLog.rc",
+      "category": "loose resource candidate",
+      "bytes": 8946,
+      "sha256": "3a018712d29bfb3bb0d877469dd99a2cda412a093e33f6998ad94fc4fd0908ee",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_UserLog/plugin.manifest",
+      "category": "loose resource candidate",
+      "bytes": 85,
+      "sha256": "a284d5731659ceeb61a72f25ca4ad17882fe1f95f8d39d1ab49bbe2bfe364605",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_UserPunishment/SR_UserPunishment.rc",
+      "category": "loose resource candidate",
+      "bytes": 6833,
+      "sha256": "1e7dfcb080069c7489ec59ed1c36962cc87e4d94b4a7dc36ba71ecb1199b4db7",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/SR_UserPunishment/MailSender/MailSender.rc",
+      "category": "loose resource candidate",
+      "bytes": 860,
+      "sha256": "813b22c85bdb63250d6e37e43446bc5904bfa982cfc50a636e7310492def3666",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/Security/Security.rc",
+      "category": "loose resource candidate",
+      "bytes": 4321,
+      "sha256": "7ab054ea6a8cb4e58bda0560eaabf8ea8edaf8a9bd1fee4d8f5324bb1c51893e",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/ServerControl.rc",
+      "category": "loose resource candidate",
+      "bytes": 2994,
+      "sha256": "f624a0596438fc4e84294cd33d1f0dd8a660cdd74685d09054eca4c3ab5cecff",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/102.ico",
+      "category": "loose resource candidate",
+      "bytes": 3638,
+      "sha256": "a25e7adeb04b7c97347143957574dec9df9b9f974f6f619e59adc46b302f6e06",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/103.ico",
+      "category": "loose resource candidate",
+      "bytes": 3638,
+      "sha256": "90728d7253afb8e80cb38935ca372a82517df745daa02584e5295d01b2bbd449",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/104.ico",
+      "category": "loose resource candidate",
+      "bytes": 3638,
+      "sha256": "03ddb8d9b4559e3f0c1ceca3b7c5d9e8e2e67fa97970a113259056c93b0fed7b",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/105.ico",
+      "category": "loose resource candidate",
+      "bytes": 3638,
+      "sha256": "a210e48c3afa14a528d35ab33ac58a2c2e7fe131727e4478aff74be46cd5407f",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/106.ico",
+      "category": "loose resource candidate",
+      "bytes": 3638,
+      "sha256": "4b394ead1a3ed320fcb6fafd9e2c442a05b7533eeadc15081d1a665feedba44f",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/107.ico",
+      "category": "loose resource candidate",
+      "bytes": 3638,
+      "sha256": "19dddc831bf794c72590ac78d57409f234648539957c0c9465572b3f786b9625",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/108.ico",
+      "category": "loose resource candidate",
+      "bytes": 4398,
+      "sha256": "e9ebd3f2dc366b0252248bf4e00e3256ae69d468f93a014a9fd36ca8b9e5c573",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/109.ico",
+      "category": "loose resource candidate",
+      "bytes": 3638,
+      "sha256": "6b9fafde4534539803c569d10303de6e76afe06fde75101f2e45d70e26f573a5",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/110.ico",
+      "category": "loose resource candidate",
+      "bytes": 3638,
+      "sha256": "b66a875a3edd11afd2caf2ac1af858da673ccc717bd6cb957f46e786dd374da6",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/114.ico",
+      "category": "loose resource candidate",
+      "bytes": 1406,
+      "sha256": "a2bf675784c44814aa1aa639d4efe4fc735765a34d8a182777a74eba98dcf144",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/115.ico",
+      "category": "loose resource candidate",
+      "bytes": 1406,
+      "sha256": "b090e268de48b6a2a2dba1c78438907ab726f4d209c3904a980194ce2757c273",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/122.wav",
+      "category": "loose resource candidate",
+      "bytes": 92782,
+      "sha256": "9ba4f45ddef1542ba4f264a03e60142957a396b77d9cbfe8f36c20aed904f3d7",
+      "signature": "RIFF"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/ServerControl/res/123.wav",
+      "category": "loose resource candidate",
+      "bytes": 438392,
+      "sha256": "0d33440f3daf79f42f888a18e2eeaaeba4862b7968d734b58754e237020a9bf3",
+      "signature": "RIFF"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/Plugins/UserControl/UserControl.rc",
+      "category": "loose resource candidate",
+      "bytes": 1251,
+      "sha256": "f5bdea6c86d571c3cd87a7331866c6c2613cc2f3d53fddec1609cfbff536f760",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_CommonServers/Tools/ServiceManager/SMC/SMC.rc",
+      "category": "loose resource candidate",
+      "bytes": 2185,
+      "sha256": "3514a48b9d7aff03d30a4ec5ca346cf11ae4dac587a9414b7735c0f03cc9b6be",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/JMX_Library/gfx/GFXFileManager/GFXFileManager.rc",
+      "category": "loose resource candidate",
+      "bytes": 2764,
+      "sha256": "4c77a0e37a3657a9899545d9f55e79e1942552a4f29b3bd5c39843e20ba34153",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/SilkroadOnline/Client/Launcher/res/Silkroad.res",
+      "category": "loose resource candidate",
+      "bytes": 15616,
+      "sha256": "50d1caebe5d9cde4a35797400919c9401df098714e709cc4d97babed6a7769fd",
+      "signature": "Win32 resource header"
+    },
+    {
+      "path": "repo/SilkroadOnline/Client/Replacer/Replacer.ico",
+      "category": "loose resource candidate",
+      "bytes": 2238,
+      "sha256": "bfdda869305d3badb15a83bb422d719a03e2e1a81d64c7867cd383192a885dd6",
+      "signature": "ICO header"
+    },
+    {
+      "path": "repo/SilkroadOnline/Client/Replacer/Replacer.rc",
+      "category": "loose resource candidate",
+      "bytes": 1973,
+      "sha256": "c7004b09e1cfbef20817e2593b4e0cc3b733207f0fbfa6b547e5c04977e9a558",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/SilkroadOnline/Client/client/res/sro_client.res",
+      "category": "loose resource candidate",
+      "bytes": 45580,
+      "sha256": "3b3f52b5c9ca1a47f9754986c24c21dc8b70d5353334bc61eadc2d9366c8ec30",
+      "signature": "Win32 resource header"
+    },
+    {
+      "path": "repo/sql/SQL-001_shard_ExistsServiceOffRentItem.sql",
+      "category": "database artifact",
+      "bytes": 676,
+      "sha256": "2ecf48f58fefc4ec766b7592348fae2bcb12d5bdc63978bf313daf441e024f81",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/sql/SQL-002_account_WriteOutResetPlayTime.sql",
+      "category": "database artifact",
+      "bytes": 575,
+      "sha256": "88990db2ccbeffee170642da3606f69332973f8c5e3b34bcb912755a5726ade3",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/sql/SQL-003_account_sr_member1.sql",
+      "category": "database artifact",
+      "bytes": 738,
+      "sha256": "6e5d7a9fef26d9f106cfff2dd152d2099a6f0ac8000d46244abbd1082f985536",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/sql/SQL-005_shard_SMC_EDIT_TRIJOB.sql",
+      "category": "database artifact",
+      "bytes": 1260,
+      "sha256": "bf57f7d6568bbef27941e211d0d3e72fe7805681727d126d875c08c597f678c8",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/sql/SQL-007_shard_ClearCOSInvItems.sql",
+      "category": "database artifact",
+      "bytes": 1819,
+      "sha256": "42a8207cb4780e4da716e8e2136013293bc0a49fe813c025ad981eb5d8b55294",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/sql/SQL-008_shard_DeleteGPHistory.sql",
+      "category": "database artifact",
+      "bytes": 1801,
+      "sha256": "0c9e1cde6221981e2c304c4d1cef688324a349ea6945a4b8c47e57ae15118a16",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/sql/SQL-009_shard_InsertSchedule_AllShard.sql",
+      "category": "database artifact",
+      "bytes": 2649,
+      "sha256": "c1a5ccc88c5fa3c94b807e8872232236611001ed73cdaa2848fd416b5b5c0bae",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/sql/SQL-010_shard_SMC_DEL_TimedJob.sql",
+      "category": "database artifact",
+      "bytes": 1004,
+      "sha256": "90bebd1434370273577b3888313817a95ba006e8cd668522d31531c56b96e46e",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/sql/SQL-011_shard_SMC_EDIT_GUILDNICK.sql",
+      "category": "database artifact",
+      "bytes": 1099,
+      "sha256": "49496f72829db63d08eb000b068ce137f6c01ee4ee85335f832be0355aedddd1",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/sql/SQL-012_account_GetUserSecurityGroup.sql",
+      "category": "database artifact",
+      "bytes": 1002,
+      "sha256": "a951e648ec9435c192612910d776f56df2c12420889421eedea92576d5ff162c",
+      "signature": "unknown / text; not parsed"
+    },
+    {
+      "path": "repo/sql/SQL-013_account_CertifyTB_User_Portal.sql",
+      "category": "database artifact",
+      "bytes": 1709,
+      "sha256": "11d6ad12dceafd759da7b6bdd0fbc53615460ac203eae5234af27cbbfcb7f56f",
+      "signature": "unknown / text; not parsed"
+    }
+  ],
+  "coverage_issues": [],
+  "checkout": "47fe999f7e005a5ecfa2508ed51416668094a131"
+}

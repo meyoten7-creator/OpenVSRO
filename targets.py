@@ -12,6 +12,8 @@ IDE projects from here as well.
     build.cmd replacer          Replacer.exe
     build.cmd gfxfilemanager    GFXFileManager.dll
     build.cmd tests             the tests of tests\, built and run
+    build.cmd characterload     native character load ownership regression (no database)
+    build.cmd itemwire          native item record and ground serialization regression (no database)
     build.cmd gamemath          the math of SR_GameServer (tests\GameMath.cpp), built and run
     build.cmd netbench          the network engine under load (tests\NetBench.cpp), built and run
     build.cmd clean             deletes the configuration's output folder
@@ -528,6 +530,10 @@ def describe(b, o):
     gm = b.compiler(SV_CFLAGS + GS_DEFS + ['/ISilkroadOnline\\Server'], TEST_OBJ, {'tests': ''})
     b.alias('gamemath', test('GameMath', gm(['tests\\GameMath.cpp']) + gs_objs + lua(GS_LUA) +
                              GS_SYSLIBS, TEST + '\\GameMath.txt', link=['/LARGEADDRESSAWARE']))
+
+    for name in ('ItemWire', 'CharacterLoad'):
+        b.alias(name.lower(), test(name, gm(['tests\\%s.cpp' % name]) + gs_objs + lua(GS_LUA) +
+                                  GS_SYSLIBS, link=['/LARGEADDRESSAWARE']))
 
     # ------------------------------------------------------------------ GFXFileManager.dll
     # JMX_Library\gfx\GFXFileManager, Joymax build 1.0.0.7 of 2006-07-11: the pack file / plain

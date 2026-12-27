@@ -1,0 +1,4 @@
+database,data_space_id,name,type_desc,is_default,is_system
+SRO_VT_ACCOUNT,1,PRIMARY,ROWS_FILEGROUP,True,False
+SRO_VT_LOG,1,PRIMARY,ROWS_FILEGROUP,True,False
+SRO_VT_SHARD,1,PRIMARY,ROWS_FILEGROUP,True,False

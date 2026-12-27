@@ -1,5 +1,7 @@
 # 31 — Native OpenVSRO SMC Redesign & Implementation Report (Phases 13–16)
 
+> **Phase 0 update · 2026-12-27** — [Correction for page 2](22-SMC-INTEGRATION-MATRIX.md): the built-in dashboard request kinds disagree with the plugin and receivers. Do not treat that page as verified. The earlier claim of no ABI change must be scoped to its own changes: `git diff 26961b4d 24ab7b42 -- JMX_CommonServers/Tools/ServiceManager/Framework/ISMPlugin.h` shows the x64 export name and two appended handle functions. There is no framework change from `24ab7b42` to this increment. Actual DLL compatibility and all UI behavior remain untested here.
+
 > **Evidence Status**: All SMC code changes were implemented directly inside the original native Win32 C++ SMC (`JMX_CommonServers/Tools/ServiceManager/SMC/`) and synchronized into `targets.py`, `ide/SMC.vcxproj`, and `ide/SMC.vcxproj.filters`. Static syntax, XML, include-resolution, symbol cross-check, and `tools/check_reinvention.py` checks all passed with `0` errors. Live Windows MSVC v145 compilation (`build.cmd smc_all`) and runtime execution against a live OpenVSRO farm remain `BLOCKED` in this Linux x86_64 sandbox (no `cl.exe`, Windows SDK, or SQL Server).
 
 ---
