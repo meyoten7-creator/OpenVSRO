@@ -159,6 +159,12 @@ def main():
     math = n.build('link', OUT + '/tests/GameMath',
                    n.cc(['tests/GameMath.cpp'], '-DSR_GAMESERVER ' + game) + gs_objs + main_objs[:1] + base + ['|'] + libs,
                    libs=group)
+    for name in ('ItemWire', 'CharacterLoad'):
+        exe = n.build('link', OUT + '/tests/' + name,
+                      n.cc(['tests/%s.cpp' % name], '-DSR_GAMESERVER ' + game) + gs_objs + main_objs[:1] + base + ['|'] + libs,
+                      libs=group)
+        result = n.build('test', exe + '.txt', [exe])
+        n.lines.append('build %s: phony %s' % (name.lower(), result))
     # A library the game server loads by name. The functions of the platform come from the program.
     exports = OUT + '/pch/GFXFileManager.map'
     write(exports, '{ global: GFXDllCreateObject; GFXDllReleaseObject; GFXFMInfo; local: *; };\n')

@@ -44,6 +44,10 @@ public:
     // -> 2 (dead) / 3 (alive, slot 66), mode 3 -> 4, mode 4 asserts, else 0.
     BYTE GetEnterFlag();
 
+    // GS main task only. The local overlap ID is unique while its job is outstanding.
+    // A canceled entry's reply cannot be adopted by a new load, even of the same PC.
+    bool ConsumeCharLoad(const AQ_CharDataLoader* pJob);
+
 public:
     float           m_fElapsed;                 // +004 0 when the character data was sent
     DWORD           m_dwRelayID;                // +008 the 0x7803 relay, answered by 0x3012
@@ -58,6 +62,7 @@ public:
     DWORD           m_dwPartyMatchingID;        // +14C copied to the player's +0x1CD0
     DWORD           m_dwPrepareTick;            // +150 GetTickCount of the 0x7802
     DWORD           m_dwLastTick;               // +154 GetTickCount of the last step
+    DWORD           m_dwLoadJobID;              // local only; never part of GAME_USER_INFO
 };
 
 typedef stdext::hash_map<DWORD, LobbyEntry*> LobbyEntryMap;

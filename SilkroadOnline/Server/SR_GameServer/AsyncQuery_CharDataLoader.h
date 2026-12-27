@@ -72,6 +72,12 @@ public:
     // the magic cubes of the inventory get their linked storage (m_Data.m_mapItemEntry).
     bool LoadCOS(CDBRecordList* pCOSList, BOOL bLoadInventory);
 
+    // For the current lobby job only: check the PC record and hand off the
+    // login-only rows exactly once, just before the character factory runs.
+    PCData* TakeLoginData();
+    // Only for the PC just created by the matching lobby load, before its reply.
+    void CommitBlockedWhisperers(CGObjPC& pc);
+
 public:
     int             m_nTarget;          // +28 CHAR_DATA_LOAD_*
     DWORD           m_dwJID;            // +2C
@@ -82,6 +88,9 @@ public:
     PCData          m_Data;             // +40
     CDBRecordList   m_listMemo;         // +130 slot 0x15 (CInstanceMemo)
     CDBRecordList   m_listBlocked;      // +13C slot 0x24 (CInstanceBlockedWhispererEntity)
+
+private:
+    bool            m_bOwnsLoginRows;   // local only: canceled jobs may skip the callback
 };
 
 AQ_JOB_POOL_DECL(AQ_CharDataLoader);
